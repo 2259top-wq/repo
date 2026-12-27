@@ -1,0 +1,1240 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f5e5c'/%3E%3Ccircle cx='14' cy='14' r='7' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M19 19 L26 26' stroke='%23f2b33d' stroke-width='4'/%3E%3C/svg%3E">
+<title>GEO / SEO 免費檢測｜你的網站，AI 搜尋找得到嗎？</title>
+<meta name="description" content="免費檢測網站 SEO 與 GEO（AI 搜尋引用友善度）：輸入網址或貼上 HTML 原始碼，立即逐項檢查標題、Meta、OG、JSON-LD 結構化資料、robots、hreflang、內容結構與 AI 引用條件，附修正建議。">
+<meta name="keywords" content="GEO檢測,SEO檢測,AI搜尋優化,GEO優化,結構化資料,JSON-LD,免費網站檢測,台灣網站設計">
+<meta name="author" content="Ray">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0f5e5c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GEO / SEO 免費檢測">
+<meta property="og:title" content="GEO / SEO 免費檢測｜你的網站，AI 搜尋找得到嗎？">
+<meta property="og:description" content="輸入網址或貼上 HTML 原始碼，立即得到 SEO 分數、GEO 分數與逐項修正清單。檢測在你的瀏覽器內完成，不上傳資料。">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="GEO / SEO 免費檢測">
+<meta name="twitter:description" content="SEO 分數 + GEO（AI 引用友善度）分數 + 逐項修正清單，免費、免註冊、瀏覽器內檢測。">
+<link rel="canonical" href="https://2259top-wq.github.io/repo/">
+<meta property="og:url" content="https://2259top-wq.github.io/repo/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://2259top-wq.github.io/repo/">
+<link rel="alternate" hreflang="x-default" href="https://2259top-wq.github.io/repo/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "GEO / SEO 免費檢測",
+      "inLanguage": "zh-Hant-TW",
+      "description": "免費檢測網站 SEO 與 GEO（AI 搜尋引用友善度），逐項檢查標題、Meta、OG、JSON-LD、robots、hreflang 與內容結構。"
+    },
+    {
+      "@type": "WebApplication",
+      "name": "GEO / SEO 免費檢測工具",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "zh-Hant-TW",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
+      "featureList": ["SEO 逐項檢測", "GEO AI 引用友善度檢測", "JSON-LD 結構化資料檢查", "貼上 HTML 原始碼檢測", "檢測報告複製與下載"]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "zh-Hant-TW",
+      "mainEntity": [
+        { "@type": "Question", "name": "GEO 是什麼？和 SEO 有什麼不同？",
+          "acceptedAnswer": { "@type": "Answer", "text": "SEO 是讓網站在 Google 等搜尋引擎的結果列表中排名靠前；GEO（Generative Engine Optimization）是讓網站在 ChatGPT、Perplexity、Google AI 摘要等 AI 回答中被引用、被推薦。兩者基礎相同：內容清楚、結構完整、資料可信；GEO 更重視答案可直接擷取、實體資訊明確與第三方提及。" } },
+        { "@type": "Question", "name": "這個檢測的分數是真的嗎？",
+          "acceptedAnswer": { "@type": "Answer", "text": "分數由你的瀏覽器即時解析網頁 HTML 原始碼逐項計算，沒有預設假分數。瀏覽器因 CORS 安全限制抓不到的網站會誠實標示，並改用貼上 HTML 原始碼模式檢測。無法從原始碼判定的項目會標示「無法判定」且不計入分母。" } },
+        { "@type": "Question", "name": "檢測需要付費或註冊嗎？資料會被上傳嗎？",
+          "acceptedAnswer": { "@type": "Answer", "text": "免費、免註冊。檢測在你的瀏覽器內完成，貼上的 HTML 原始碼不會上傳到任何伺服器。" } },
+        { "@type": "Question", "name": "GEO 分數高，就保證會被 AI 引用嗎？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不保證。分數代表網站本身的條件是否齊備；AI 是否引用還取決於內容品質、第三方網站的提及與評價、品牌知名度等因素。任何保證排名或保證被 AI 引用的說法都不可信。" } }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c2b2a; --sub:#51635f; --line:#d8e2de; --bg:#f4f7f5; --paper:#ffffff;
+  --teal:#0f5e5c; --teal-dark:#0a4543; --teal-soft:#e3efec;
+  --amber:#c47b12; --amber-soft:#fbf0dc;
+  --green:#1e7d46; --green-soft:#e2f2e7;
+  --red:#b3372e; --red-soft:#f9e6e4;
+  --grey-soft:#eef1f0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  font-size:16px;line-height:1.75;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+h1,h2,h3{font-family:"Noto Serif TC","Noto Sans TC",serif;line-height:1.35;margin:0}
+p{margin:0}
+a{color:var(--teal)}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* 頂欄 */
+.topbar{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:3px solid var(--teal)}
+.topbar-in{display:flex;align-items:center;gap:18px;min-height:60px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;color:var(--ink);text-decoration:none;min-height:44px}
+.brand-mark{width:32px;height:32px;background:var(--teal);display:grid;place-items:center;flex:none}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--sub);letter-spacing:.08em;line-height:1.2}
+nav.tabs{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+nav.tabs button{border:0;background:transparent;padding:10px 14px;min-height:44px;font-weight:700;color:var(--sub);border-bottom:3px solid transparent}
+nav.tabs button:hover{color:var(--teal)}
+nav.tabs button[aria-selected="true"]{color:var(--teal);border-bottom-color:var(--amber)}
+
+/* 版面 */
+section.page{display:none;padding:34px 0 64px}
+section.page.active{display:block}
+.eyebrow{display:inline-block;background:var(--teal);color:#fff;font-size:13px;font-weight:700;
+  letter-spacing:.14em;padding:3px 12px;margin-bottom:14px}
+.eyebrow.amber{background:var(--amber)}
+.lead{color:var(--sub);font-size:17px;max-width:46em}
+h1.big{font-size:clamp(30px,5.4vw,46px);font-weight:900;margin-bottom:14px}
+h1.big .hl{color:var(--teal);box-shadow:inset 0 -12px 0 var(--amber-soft)}
+h2.sec{font-size:clamp(23px,3.6vw,30px);font-weight:900;margin:44px 0 8px}
+h3.sub{font-size:19px;font-weight:900;margin:26px 0 6px}
+.rule{height:3px;background:var(--teal);width:56px;margin:14px 0 18px}
+.card{background:var(--paper);border:1px solid var(--line);padding:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--teal);background:var(--teal);
+  color:#fff;font-weight:700;padding:11px 22px;min-height:48px;text-decoration:none;font-size:16px}
+.btn:hover{background:var(--teal-dark)}
+.btn.ghost{background:var(--paper);color:var(--teal)}
+.btn.ghost:hover{background:var(--teal-soft)}
+.btn.amber{background:var(--amber);border-color:var(--amber)}
+.btn[disabled]{background:var(--grey-soft);border-color:var(--line);color:var(--sub);cursor:not-allowed}
+.btn.small{padding:7px 14px;min-height:40px;font-size:14px}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 9px;vertical-align:middle}
+.chip.pass{background:var(--green-soft);color:var(--green)}
+.chip.warn{background:var(--amber-soft);color:var(--amber)}
+.chip.fail{background:var(--red-soft);color:var(--red)}
+.chip.na{background:var(--grey-soft);color:var(--sub)}
+
+/* 檢測器 */
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+.detector{border:2px solid var(--teal);background:var(--paper);padding:24px}
+.detector h2{font-size:21px;font-weight:900;margin-bottom:4px}
+.mode-row{display:flex;gap:0;border:2px solid var(--teal);margin:16px 0}
+.mode-row button{flex:1;border:0;background:var(--paper);padding:11px 8px;min-height:48px;font-weight:700;color:var(--sub)}
+.mode-row button[aria-pressed="true"]{background:var(--teal);color:#fff}
+label.f{display:block;font-weight:700;margin:14px 0 6px;font-size:15px}
+input[type="url"],input[type="text"],input[type="tel"],select,textarea{
+  width:100%;border:1.5px solid var(--line);background:#fff;padding:11px 12px;min-height:48px;color:var(--ink)}
+textarea{line-height:1.6;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.hint{font-size:13.5px;color:var(--sub);margin-top:6px}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.sample-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.sample-row span{font-size:13.5px;color:var(--sub);align-self:center}
+.notice{border-left:5px solid var(--amber);background:var(--amber-soft);padding:14px 16px;margin-top:16px;font-size:15px}
+.notice.red{border-left-color:var(--red);background:var(--red-soft)}
+.notice ol{margin:8px 0 0;padding-left:22px}
+[hidden]{display:none !important}
+
+/* 結果 */
+#result{margin-top:34px}
+.score-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.score-card{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--teal);padding:22px}
+.score-card.geo{border-top-color:var(--amber)}
+.score-card .name{font-weight:900;font-size:17px}
+.score-card .num{font-family:"Noto Serif TC",serif;font-size:64px;font-weight:900;line-height:1.1}
+.score-card .num small{font-size:22px;color:var(--sub)}
+.bar{height:12px;background:var(--grey-soft);margin:10px 0}
+.bar i{display:block;height:100%;background:var(--teal)}
+.geo .bar i{background:var(--amber)}
+.score-card .verdict{font-weight:700}
+.score-meta{color:var(--sub);font-size:14px}
+.check-group{margin-top:28px}
+.check-group>h3{font-size:20px;font-weight:900;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.check-list{border:1px solid var(--line);background:var(--paper);margin-top:12px}
+.check{display:grid;grid-template-columns:86px 1fr;gap:14px;padding:15px 18px;border-bottom:1px solid var(--line)}
+.check:last-child{border-bottom:0}
+.check .st{padding-top:2px}
+.check .t{font-weight:700}
+.check .found{font-size:14px;color:var(--sub);word-break:break-all}
+.check .found code{background:var(--grey-soft);padding:0 5px;font-size:13px}
+.check .fix{font-size:14.5px;margin-top:3px}
+.check .fix b{color:var(--teal)}
+.summary-strip{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.summary-strip .s{background:var(--paper);border:1px solid var(--line);padding:10px 16px;font-weight:700}
+.spin{display:inline-block;width:16px;height:16px;border:3px solid var(--teal-soft);border-top-color:var(--teal);
+  border-radius:50%;animation:sp .7s linear infinite;vertical-align:-3px;margin-right:8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}html{scroll-behavior:auto}}
+
+/* 通用內容 */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step-num{font-family:"Noto Serif TC",serif;font-size:34px;font-weight:900;color:var(--amber);line-height:1}
+.card h3{font-size:18px;font-weight:900;margin:8px 0 6px}
+.card p{color:var(--sub);font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line)}
+th,td{border-bottom:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top;font-size:15px}
+th{background:var(--teal-soft);font-weight:900}
+tr:last-child td{border-bottom:0}
+ul.tick{margin:8px 0;padding-left:0;list-style:none}
+ul.tick li{padding:5px 0 5px 26px;position:relative}
+ul.tick li::before{content:"";position:absolute;left:2px;top:14px;width:12px;height:7px;
+  border-left:3px solid var(--teal);border-bottom:3px solid var(--teal);transform:rotate(-45deg)}
+ul.cross li::before{border:0;content:"×";color:var(--red);font-weight:900;top:4px;left:4px;width:auto;height:auto;transform:none}
+details.faq{background:var(--paper);border:1px solid var(--line);margin-top:10px}
+details.faq summary{padding:15px 18px;font-weight:700;cursor:pointer;min-height:48px}
+details.faq .a{padding:0 18px 16px;color:var(--sub)}
+.cta-band{background:var(--teal);color:#fff;padding:30px;margin-top:48px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.cta-band h2{font-size:24px;font-weight:900}
+.cta-band p{color:#cfe4e0}
+.cta-band .btn{background:#fff;color:var(--teal);border-color:#fff;margin-left:auto}
+.cta-band .btn:hover{background:var(--amber-soft)}
+
+/* 作品 */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.work{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column}
+.work .head{padding:18px 20px 0}
+.work .cat{font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--amber)}
+.work h3{font-size:20px;font-weight:900;margin:4px 0}
+.work p{color:var(--sub);font-size:14.5px;padding:0 20px;flex:1}
+.work .tags{padding:12px 20px;display:flex;gap:6px;flex-wrap:wrap}
+.work .tags span{background:var(--teal-soft);color:var(--teal-dark);font-size:12.5px;font-weight:700;padding:2px 9px}
+.work a.go{display:block;border-top:1px solid var(--line);padding:13px 20px;font-weight:700;text-decoration:none;min-height:48px}
+.work a.go:hover{background:var(--teal-soft)}
+
+/* 聯絡 */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.form-grid .full{grid-column:1/-1}
+#leadOut{white-space:pre-wrap;background:var(--grey-soft);border:1px solid var(--line);padding:16px;font-size:15px;min-height:120px}
+
+footer{background:var(--ink);color:#b9c8c4;margin-top:0;padding:34px 0 44px;font-size:14.5px}
+footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
+footer b{color:#fff}
+footer a{color:#e8f1ee;display:inline-block;padding:9px 2px;min-height:40px}
+
+@media (max-width:860px){
+  .hero-grid,.cols,.score-grid,.form-grid{grid-template-columns:1fr}
+  .cols3,.work-grid{grid-template-columns:1fr 1fr}
+  nav.tabs{margin-left:0}
+  .check{grid-template-columns:1fr;gap:4px}
+  table.resp th{display:none}
+  table.resp td{display:block;border-bottom:0;padding:8px 14px}
+  table.resp tr{display:block;border-bottom:2px solid var(--line);padding:8px 0}
+  table.resp td::before{content:attr(data-k);display:block;font-weight:900;color:var(--teal);font-size:13px}
+}
+@media (max-width:540px){.cols3,.work-grid{grid-template-columns:1fr}.score-card .num{font-size:52px}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/home" data-nav="home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 32 32"><circle cx="14" cy="14" r="7" fill="none" stroke="#fff" stroke-width="3"/><path d="M19 19 L26 26" stroke="#f2b33d" stroke-width="4"/></svg>
+      </span>
+      <span>GEO / SEO 免費檢測<small>AI 搜尋引用友善度 · 逐項健檢</small></span>
+    </a>
+    <nav class="tabs" role="tablist" aria-label="主要分頁">
+      <button role="tab" data-nav="home" aria-selected="true">首頁檢測</button>
+      <button role="tab" data-nav="geo" aria-selected="false">GEO 是什麼</button>
+      <button role="tab" data-nav="items" aria-selected="false">檢測項目說明</button>
+      <button role="tab" data-nav="works" aria-selected="false">案例作品</button>
+      <button role="tab" data-nav="contact" aria-selected="false">聯絡我們</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ 首頁檢測 ============ -->
+<section class="page active" data-page="home">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">免費檢測 · 免註冊</span>
+        <h1 class="big">你的網站，<span class="hl">AI 搜尋</span>找得到嗎？</h1>
+        <p class="lead">現在很多人不再翻 Google 十藍連結，而是直接問 ChatGPT、Perplexity 或看 Google 的 AI 摘要。AI 回答時引用的，是那些「結構清楚、資料齊全、答案好擷取」的網站。</p>
+        <p class="lead" style="margin-top:12px">這個工具同時檢查兩件事：<b>SEO</b>（搜尋引擎看不看得懂你的網站）與 <b>GEO</b>（AI 回答時容不容易引用你），逐項列出缺了什麼、怎麼補。檢測在你的瀏覽器內完成，資料不上傳。</p>
+        <div class="summary-strip" aria-label="檢測特色">
+          <span class="s">SEO 分數</span><span class="s">GEO 分數</span>
+          <span class="s">逐項修正清單</span><span class="s">報告可複製下載</span>
+        </div>
+        <h3 class="sub">檢測怎麼做</h3>
+        <div class="cols3" style="grid-template-columns:1fr;gap:10px">
+          <div class="card" style="padding:16px 20px"><span class="step-num">1</span> <b>輸入網址，或貼上 HTML 原始碼</b><p>網址模式會嘗試直接抓取；多數網站受瀏覽器 CORS 安全限制抓不到，這時改貼原始碼，一樣準。</p></div>
+          <div class="card" style="padding:16px 20px"><span class="step-num">2</span> <b>逐項解析，不給假分數</b><p>標題、Meta、OG、JSON-LD、robots、hreflang、標題階層、圖片 alt、聯絡資訊、FAQ 結構……一項一項驗。</p></div>
+          <div class="card" style="padding:16px 20px"><span class="step-num">3</span> <b>照清單補，或交給我們補</b><p>每一項都附修正建議。自己改得動就自己改；想省時間，複製報告到聯絡頁找我們。</p></div>
+        </div>
+      </div>
+
+      <div class="detector" id="detector">
+        <h2>開始檢測</h2>
+        <p class="hint" style="margin:0">通常幾秒出結果。無法從原始碼判定的項目會標示「無法判定」，不計入分母，不灌水。</p>
+        <div class="mode-row" role="group" aria-label="檢測方式">
+          <button type="button" id="modeUrlBtn" aria-pressed="true">輸入網址</button>
+          <button type="button" id="modeHtmlBtn" aria-pressed="false">貼上 HTML 原始碼</button>
+        </div>
+
+        <form id="urlForm">
+          <label class="f" for="urlInput">網站網址</label>
+          <input type="url" id="urlInput" placeholder="https://example.com.tw" autocomplete="url" inputmode="url">
+          <p class="hint">瀏覽器會嘗試直接抓取該頁。提醒：多數網站基於 CORS 安全政策不允許跨站抓取，抓不到不代表網站有問題，屆時請改用貼上原始碼模式。</p>
+          <div class="btn-row">
+            <button class="btn" type="submit" id="urlGo">檢測這個網址</button>
+          </div>
+        </form>
+
+        <form id="htmlForm" hidden>
+          <label class="f" for="htmlInput">貼上網頁 HTML 原始碼</label>
+          <textarea id="htmlInput" rows="9" placeholder="在目標網頁按 Ctrl+U（Mac：⌥⌘U）檢視原始碼，全選複製後貼到這裡"></textarea>
+          <p class="hint">原始碼只在你的瀏覽器內解析，不會上傳。貼得越完整（包含 &lt;head&gt; 區段）檢測越準。</p>
+          <div class="btn-row">
+            <button class="btn" type="submit">檢測這份原始碼</button>
+            <button class="btn ghost" type="button" id="clearHtml">清空</button>
+          </div>
+        </form>
+
+        <div class="sample-row">
+          <span>先試試看：</span>
+          <button class="btn ghost small" type="button" id="selfTest">檢測本站原始碼</button>
+          <button class="btn ghost small" type="button" id="sampleGood">示範原始碼（完整版）</button>
+          <button class="btn ghost small" type="button" id="sampleBad">示範原始碼（缺漏版）</button>
+        </div>
+
+        <div id="detectorMsg" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div id="result" aria-live="polite"></div>
+
+    <h2 class="sec">分數怎麼看</h2>
+    <div class="rule"></div>
+    <table class="resp">
+      <tr><th style="width:150px">分數區間</th><th>意思</th><th style="width:300px">建議動作</th></tr>
+      <tr><td data-k="分數區間"><b>85 分以上</b></td><td data-k="意思">網站本身條件齊備，搜尋引擎與 AI 都容易理解。</td><td data-k="建議動作">把力氣放在內容更新與第三方提及（Google 商家、評價、社群）。</td></tr>
+      <tr><td data-k="分數區間"><b>65–84 分</b></td><td data-k="意思">基礎不錯，但有幾項關鍵缺漏，常見是結構化資料或 OG 不完整。</td><td data-k="建議動作">照清單補齊紅色與黃色項目，通常半天到一天可完成。</td></tr>
+      <tr><td data-k="分數區間"><b>40–64 分</b></td><td data-k="意思">搜尋引擎看得懂一部分，AI 引用條件明顯不足。</td><td data-k="建議動作">優先補標題、描述、JSON-LD、聯絡資訊與 FAQ 區塊。</td></tr>
+      <tr><td data-k="分數區間"><b>40 分以下</b></td><td data-k="意思">多半是套版站或舊站，基礎標籤大量缺失。</td><td data-k="建議動作">建議整站健檢後一次補齊，或考慮改版。</td></tr>
+    </table>
+    <p class="hint" style="margin-top:10px">分數代表「網站本身條件是否齊備」，不保證排名、也不保證被 AI 引用。AI 是否引用你，還取決於內容品質與第三方網站的提及。</p>
+
+    <div class="cta-band">
+      <div>
+        <h2>檢測完發現一堆紅字？</h2>
+        <p>把報告複製下來，帶到聯絡頁，我們照清單逐項幫你補齊。</p>
+      </div>
+      <button class="btn" type="button" data-nav="contact">帶著報告聯絡我們</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GEO 是什麼 ============ -->
+<section class="page" data-page="geo">
+  <div class="wrap">
+    <span class="eyebrow">觀念先講清楚</span>
+    <h1 class="big">GEO 是什麼？和 SEO 差在哪？</h1>
+    <p class="lead"><b>GEO（Generative Engine Optimization，生成式引擎優化）</b>，是讓你的網站出現在 AI 回答裡：ChatGPT 推薦店家時提到你、Perplexity 回答問題時引用你的文章、Google AI 摘要把你的服務列進去。</p>
+    <p class="lead" style="margin-top:12px"><b>SEO</b> 則是讓你在傳統搜尋結果列表中排得前面。兩者不是二選一：SEO 的基礎沒打好，GEO 也做不起來；差別在於 AI 更挑「答案能不能直接拿去用」。</p>
+
+    <h2 class="sec">SEO 與 GEO 對照</h2>
+    <div class="rule"></div>
+    <table class="resp">
+      <tr><th style="width:170px">比較項目</th><th>SEO（搜尋引擎優化）</th><th>GEO（AI 引用優化）</th></tr>
+      <tr><td data-k="比較項目"><b>目標</b></td><td data-k="SEO">在 Google 搜尋結果排前面，被點進來</td><td data-k="GEO">在 AI 回答中被引用、被推薦，不一定有點擊</td></tr>
+      <tr><td data-k="比較項目"><b>誰在讀你的網站</b></td><td data-k="SEO">搜尋引擎爬蟲建立索引</td><td data-k="GEO">AI 模型與即時檢索系統擷取段落組答案</td></tr>
+      <tr><td data-k="比較項目"><b>最重視什麼</b></td><td data-k="SEO">關鍵字對應、連結權重、頁面速度、標籤完整</td><td data-k="GEO">答案可直接擷取、實體資訊明確（你是誰、在哪、做什麼）、資料可信</td></tr>
+      <tr><td data-k="比較項目"><b>結構化資料</b></td><td data-k="SEO">有助於搜尋結果顯示星等、FAQ 等複合式結果</td><td data-k="GEO">幾乎是必備：JSON-LD 讓 AI 一眼看懂你的商家、服務、問答</td></tr>
+      <tr><td data-k="比較項目"><b>第三方提及</b></td><td data-k="SEO">反向連結影響排名</td><td data-k="GEO">影響更大：AI 引用來源多來自第三方（評價站、目錄、社群、新聞），只有自己官網遠遠不夠</td></tr>
+      <tr><td data-k="比較項目"><b>成效怎麼量</b></td><td data-k="SEO">排名、曝光、點擊（Search Console 看得到）</td><td data-k="GEO">直接問 AI 看有沒有被提到；目前沒有官方完整報表</td></tr>
+    </table>
+
+    <h2 class="sec">AI 引用網站時，實際在看什麼</h2>
+    <div class="rule"></div>
+    <div class="cols">
+      <div class="card">
+        <h3>網站本身能控制的</h3>
+        <ul class="tick">
+          <li><b>你是誰講清楚</b>：站名、服務、地區、電話、地址，在標題、描述與 JSON-LD 裡一致出現。</li>
+          <li><b>答案寫在明處</b>：用問句當小標題，底下第一段直接給答案，不要繞圈子。</li>
+          <li><b>結構好擷取</b>：清單、表格、FAQ 區塊，讓 AI 能整段搬走引用。</li>
+          <li><b>資料標明來源與日期</b>：作者、更新日期、引用出處，提高可信度。</li>
+          <li><b>爬蟲進得來</b>：robots.txt 不要擋掉 AI 爬蟲，重要內容不要只放在圖片或 JS 裡。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>網站以外、但更關鍵的</h3>
+        <ul class="tick">
+          <li><b>Google 商家檔案</b>：在地商家被 AI 推薦的頭號來源，資料要完整、評價要回覆。</li>
+          <li><b>第三方目錄與平台</b>：產業目錄、接案平台、評價站上的商家資訊要一致。</li>
+          <li><b>社群與社團提及</b>：Facebook 社團、論壇裡真實的討論與推薦。</li>
+          <li><b>一致性</b>：到處出現的店名、電話、地址寫法要一模一樣，AI 才敢認定是同一家。</li>
+        </ul>
+        <p style="margin-top:8px">老實說：只把官網做到滿分、第三方一片空白，AI 還是不太會引用你。官網是地基，第三方提及是牆。</p>
+      </div>
+    </div>
+
+    <h2 class="sec">常見誤解，先打預防針</h2>
+    <div class="rule"></div>
+    <div class="cols">
+      <div class="card">
+        <h3>這些說法不要信</h3>
+        <ul class="tick cross">
+          <li>「保證被 ChatGPT 推薦」——沒有人能保證，AI 回答每天都在變。</li>
+          <li>「裝個外掛 GEO 就滿分」——標籤只是入場券，內容與第三方提及才是主菜。</li>
+          <li>「關鍵字塞好塞滿」——對 AI 沒用，讀起來不像人話反而扣分。</li>
+          <li>「AI 搜尋會取代 Google，所以 SEO 不用做了」——AI 檢索的來源正是搜尋索引，SEO 是 GEO 的地基。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>實際可行的順序</h3>
+        <ul class="tick">
+          <li>先跑一次本站檢測，把紅色項目補齊（多半是標籤與結構化資料）。</li>
+          <li>把服務頁改成「問句標題＋直接答案＋清單表格」。</li>
+          <li>補上 FAQ 區塊與 FAQPage 結構化資料。</li>
+          <li>建立或完善 Google 商家檔案與第三方目錄。</li>
+          <li>每月直接問 AI 幾個關鍵問題，記錄有沒有被提到，追蹤變化。</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="sec">常見問題</h2>
+    <div class="rule"></div>
+    <details class="faq"><summary>GEO 是什麼？和 SEO 有什麼不同？</summary>
+      <div class="a">SEO 是讓網站在 Google 等搜尋引擎的結果列表中排名靠前；GEO（Generative Engine Optimization）是讓網站在 ChatGPT、Perplexity、Google AI 摘要等 AI 回答中被引用、被推薦。兩者基礎相同：內容清楚、結構完整、資料可信；GEO 更重視答案可直接擷取、實體資訊明確與第三方提及。</div></details>
+    <details class="faq"><summary>這個檢測的分數是真的嗎？</summary>
+      <div class="a">分數由你的瀏覽器即時解析網頁 HTML 原始碼逐項計算，沒有預設假分數。瀏覽器因 CORS 安全限制抓不到的網站會誠實標示，並改用貼上 HTML 原始碼模式檢測。無法從原始碼判定的項目會標示「無法判定」且不計入分母。</div></details>
+    <details class="faq"><summary>檢測需要付費或註冊嗎？資料會被上傳嗎？</summary>
+      <div class="a">免費、免註冊。檢測在你的瀏覽器內完成，貼上的 HTML 原始碼不會上傳到任何伺服器。</div></details>
+    <details class="faq"><summary>GEO 分數高，就保證會被 AI 引用嗎？</summary>
+      <div class="a">不保證。分數代表網站本身的條件是否齊備；AI 是否引用還取決於內容品質、第三方網站的提及與評價、品牌知名度等因素。任何保證排名或保證被 AI 引用的說法都不可信。</div></details>
+    <details class="faq"><summary>小店家、個人工作室需要做 GEO 嗎？</summary>
+      <div class="a">在地服務最值得做。當客人問 AI「附近哪家記帳士可靠」「這區除甲醛找誰」，被提到的那一家直接拿到詢問。把商家資訊、服務地區、評價整理齊全，成本不高，效益直接。</div></details>
+
+    <div class="cta-band">
+      <div><h2>先看自己的分數</h2><p>跑一次檢測，清單會告訴你先補哪幾項最划算。</p></div>
+      <button class="btn" type="button" data-nav="home">回首頁檢測</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 檢測項目說明 ============ -->
+<section class="page" data-page="items">
+  <div class="wrap">
+    <span class="eyebrow">檢測標準公開</span>
+    <h1 class="big">我們檢查哪些項目</h1>
+    <p class="lead">標準全部攤開，沒有黑箱。每一項都標明檢查方式與及格標準，你可以拿同一套標準去驗任何一家廠商的報價單。</p>
+    <p class="lead" style="margin-top:10px">計分方式：每項依「通過／待改善／缺失」給分，SEO 與 GEO 分別加總換算成百分制。標示「無法判定」的項目（例如貼上原始碼時無法驗證 HTTPS 與 robots.txt）不計入分母。</p>
+
+    <h2 class="sec">SEO 檢測項目</h2>
+    <div class="rule"></div>
+    <div id="seoItems"></div>
+
+    <h2 class="sec">GEO 檢測項目（AI 引用友善度）</h2>
+    <div class="rule"></div>
+    <div id="geoItems"></div>
+
+    <h2 class="sec">這個工具驗不到的事</h2>
+    <div class="rule"></div>
+    <div class="card">
+      <p>誠實交代邊界：以下項目需要伺服器端工具或帳號權限，本工具不假裝能驗，報告裡也不會出現這些假數據。</p>
+      <ul class="tick">
+        <li><b>實際排名與流量</b>：要看 Google Search Console 與關鍵字排名追蹤。</li>
+        <li><b>頁面速度（Core Web Vitals）</b>：要用 PageSpeed Insights 實測。</li>
+        <li><b>反向連結品質</b>：需要連結資料庫（Ahrefs、Semrush 等）。</li>
+        <li><b>AI 實際引用情況</b>：要直接向 ChatGPT、Perplexity 提問實測，並長期記錄。</li>
+        <li><b>第三方提及完整度</b>：Google 商家、目錄、評價站需逐一人工核對。</li>
+      </ul>
+      <p>需要這幾項的完整健檢，帶著本站報告到聯絡頁，我們再逐項談。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 案例作品 ============ -->
+<section class="page" data-page="works">
+  <div class="wrap">
+    <span class="eyebrow">實際上線的網站</span>
+    <h1 class="big">案例作品</h1>
+    <p class="lead">以下都是實際上線、可以點進去看的網站。每一站都套用本站檢測的同一套標準：標籤齊全、結構化資料完整、內容寫給人看也寫給 AI 看。你可以直接複製任一站的網址回首頁檢測驗證。</p>
+
+    <div class="work-grid">
+      <article class="work">
+        <div class="head"><span class="cat">記帳士事務所 · 官網改版</span><h3>永登工商稅務記帳士事務所</h3></div>
+        <p>事務所官網重新設計：服務項目、申報時程、常見問題整理成清楚分頁，補齊 LocalBusiness 結構化資料與在地搜尋標籤，讓 AI 回答「記帳士推薦」時有完整資料可引用。</p>
+        <div class="tags"><span>SEO 標籤</span><span>JSON-LD</span><span>FAQ 結構</span></div>
+        <a class="go" href="https://2259top-wq.github.io/YDCOM" target="_blank" rel="noopener">開啟網站 →</a>
+      </article>
+      <article class="work">
+        <div class="head"><span class="cat">居家清潔 · 服務型網站</span><h3>日日好宅</h3></div>
+        <p>居家清潔服務站：服務分頁、價格說明、預約流程與客戶評價完整呈現，圖片與服務內容對應，OG 分享標籤與結構化資料齊全。</p>
+        <div class="tags"><span>多分頁架構</span><span>OG 分享</span><span>服務 Schema</span></div>
+        <a class="go" href="https://2259top-wq.github.io/clearn/" target="_blank" rel="noopener">開啟網站 →</a>
+      </article>
+      <article class="work">
+        <div class="head"><span class="cat">AI 顧問 · 企業服務</span><h3>智領 AI 企業規劃</h3></div>
+        <p>AI 企業導入顧問站：服務方案、案例、價格與團隊資訊分頁呈現，文案具體不空泛，中文標題階層與結構化資料完整。</p>
+        <div class="tags"><span>內容架構</span><span>JSON-LD</span><span>GEO 友善文案</span></div>
+        <a class="go" href="https://2259top-wq.github.io/AI/" target="_blank" rel="noopener">開啟網站 →</a>
+      </article>
+      <article class="work">
+        <div class="head"><span class="cat">工程資產庫 · 模組化工具</span><h3>自動化設備工程資產庫</h3></div>
+        <p>模組化工程資產庫：挑選模組即時組出成本、BOM 與 SOP。分類索引式排版，SEO 標籤補齊，工程資料以表格呈現好擷取。</p>
+        <div class="tags"><span>工具型網站</span><span>表格結構</span><span>SEO 標籤</span></div>
+        <a class="go" href="https://2259top-wq.github.io/automation-assets/" target="_blank" rel="noopener">開啟網站 →</a>
+      </article>
+      <article class="work">
+        <div class="head"><span class="cat">除甲醛 · 在地服務</span><h3>除甲醛服務官網</h3></div>
+        <p>除甲醛在地服務站：施工流程、檢測說明、價格與聯絡資訊清楚，分享連結帶站名與說明，方便在社群與 LINE 傳播。</p>
+        <div class="tags"><span>在地 SEO</span><span>OG 分享</span><span>聯絡資訊</span></div>
+        <a class="go" href="https://2259top-wq.github.io/formaldehyde/" target="_blank" rel="noopener">開啟網站 →</a>
+      </article>
+      <article class="work">
+        <div class="head"><span class="cat">設計規範 · 武器庫</span><h3>設計武器庫</h3></div>
+        <p>我們做網站用的設計規範庫：版式、配色、字體與去 AI 味檢查規則全公開。上面每個案例站，都是照這套規範做出來的。</p>
+        <div class="tags"><span>設計規範</span><span>去 AI 味</span><span>公開文件</span></div>
+        <a class="go" href="https://2259top-wq.github.io/Wsp2026" target="_blank" rel="noopener">開啟網站 →</a>
+      </article>
+    </div>
+
+    <div class="cta-band">
+      <div><h2>你的網站也想做到這個標準？</h2><p>先跑檢測看缺多少，再決定自己補還是交給我們。</p></div>
+      <button class="btn" type="button" data-nav="home">免費檢測我的網站</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 聯絡我們 ============ -->
+<section class="page" data-page="contact">
+  <div class="wrap">
+    <span class="eyebrow amber">留下需求</span>
+    <h1 class="big">聯絡我們</h1>
+    <p class="lead">填好下面欄位，會即時產生一則整理好的訊息，你可以複製後貼到 LINE、Messenger 或 Email 傳給我們。這個頁面不會把資料上傳到任何伺服器。</p>
+
+    <div class="cols" style="margin-top:26px;align-items:start">
+      <form class="card" id="leadForm">
+        <h3 style="margin-top:0">你的需求</h3>
+        <div class="form-grid">
+          <div>
+            <label class="f" for="fName">姓名 / 稱呼 *</label>
+            <input type="text" id="fName" placeholder="例如：王先生" autocomplete="name">
+          </div>
+          <div>
+            <label class="f" for="fCompany">公司 / 店名</label>
+            <input type="text" id="fCompany" placeholder="例如：大同水電行" autocomplete="organization">
+          </div>
+          <div>
+            <label class="f" for="fSite">現有網站網址</label>
+            <input type="url" id="fSite" placeholder="沒有網站可留空" autocomplete="url">
+          </div>
+          <div>
+            <label class="f" for="fContact">回覆方式（電話或 LINE ID）*</label>
+            <input type="text" id="fContact" placeholder="例如：0912-345-678" autocomplete="tel">
+          </div>
+          <div class="full">
+            <label class="f" for="fNeed">需要什麼服務</label>
+            <select id="fNeed">
+              <option>SEO / GEO 健檢後補齊缺漏</option>
+              <option>新網站設計（含 SEO / GEO 標籤）</option>
+              <option>舊網站改版</option>
+              <option>只想先諮詢，了解行情</option>
+              <option>其他</option>
+            </select>
+          </div>
+          <div class="full">
+            <label class="f" for="fMsg">補充說明</label>
+            <textarea id="fMsg" rows="4" placeholder="例如：想被 AI 推薦的關鍵字、服務地區、預算範圍、希望完成時間"></textarea>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn ghost" type="button" id="attachReport">把最近檢測結果帶入訊息</button>
+        </div>
+        <p class="hint" id="attachHint">尚未檢測：先到首頁跑一次檢測，報告摘要會自動附在訊息裡，溝通更快。</p>
+      </form>
+
+      <div class="card">
+        <h3 style="margin-top:0">產生的訊息</h3>
+        <div id="leadOut">（填寫左邊欄位，這裡會即時產生訊息）</div>
+        <div class="btn-row">
+          <button class="btn" type="button" id="copyLead">複製訊息</button>
+          <button class="btn ghost" type="button" id="dlLead">下載成文字檔</button>
+        </div>
+        <p class="hint" id="copyHint" aria-live="polite"></p>
+        <div class="notice" style="margin-top:18px">
+          <b>官方 LINE 串接中</b>：LINE 官方帳號還在申請設定，尚未開放。先用複製訊息的方式聯絡，串接完成後這裡會換成正式加入按鈕——不會放假連結騙你點。
+          <div class="btn-row"><button class="btn" type="button" disabled>加入官方 LINE（串接中）</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>GEO / SEO 免費檢測</b><br>
+      檢測在瀏覽器內完成，不上傳資料。分數代表網站條件齊備程度，不保證排名或 AI 引用。
+    </div>
+    <div>
+      <a href="#/home" data-nav="home">首頁檢測</a> ·
+      <a href="#/geo" data-nav="geo">GEO 是什麼</a> ·
+      <a href="#/items" data-nav="items">檢測項目</a> ·
+      <a href="#/works" data-nav="works">案例作品</a> ·
+      <a href="#/contact" data-nav="contact">聯絡我們</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function clip(s,n){s=String(s||"").replace(/\s+/g," ").trim();return s.length>n?s.slice(0,n)+"…":s}
+
+/* ---------- 分頁 ---------- */
+var PAGES=["home","geo","items","works","contact"];
+function showPage(name){
+  if(PAGES.indexOf(name)<0)name="home";
+  $$("section.page").forEach(function(sec){sec.classList.toggle("active",sec.getAttribute("data-page")===name)});
+  $$("nav.tabs button").forEach(function(b){b.setAttribute("aria-selected",b.getAttribute("data-nav")===name?"true":"false")});
+  if(location.hash!=="#/"+name){history.replaceState(null,"","#/"+name)}
+  window.scrollTo(0,0);
+}
+document.addEventListener("click",function(e){
+  var t=e.target.closest?e.target.closest("[data-nav]"):null;
+  if(t){e.preventDefault();showPage(t.getAttribute("data-nav"))}
+});
+window.addEventListener("hashchange",function(){
+  var m=location.hash.match(/^#\/(\w+)/);if(m)showPage(m[1]);
+});
+
+/* ---------- 檢測項目定義（說明頁與計分共用） ---------- */
+var ITEM_DEFS={
+seo:[
+["title","網頁標題 Title","有標題且 10–60 字","搜尋結果與 AI 引用時顯示的名稱，太短講不清、太長被截斷。"],
+["desc","Meta 描述 Description","有描述且 50–170 字","搜尋結果摘要與 AI 理解頁面主題的重要依據。"],
+["viewport","行動裝置 Viewport","有設定 width=device-width","手機排版是否正常，Google 以行動版為主要索引。"],
+["charset","字元編碼 Charset","有宣告 UTF-8","避免中文亂碼，爬蟲正確解析內容。"],
+["lang","語言宣告 Lang","html 標籤有 lang（如 zh-Hant-TW）","讓搜尋引擎與 AI 知道內容語言與地區。"],
+["canonical","標準網址 Canonical","有設定且為完整網址","避免重複內容分散權重，指定正式版本。"],
+["robotsMeta","Robots 標籤","未設定 noindex","若誤設 noindex，整頁不會出現在搜尋結果。"],
+["hreflang","多語言 Hreflang","多語站需設定；單一語言站可省略","告訴搜尋引擎各語言版本對應關係。"],
+["favicon","網站圖示 Favicon","有設定","搜尋結果與瀏覽器分頁顯示品牌圖示。"],
+["h1","H1 主標題","恰好一個且有文字","整頁主題訊號，一頁一個最清楚。"],
+["headings","標題階層 H2/H3","至少兩個 H2 分段","讓搜尋引擎與 AI 理解內容結構、方便擷取段落。"],
+["imgAlt","圖片替代文字 Alt","九成以上圖片有 alt","圖片搜尋、無障礙，以及 AI 理解圖片內容。"],
+["og","OG 分享標籤","og:title/description/image/type/site_name 齊全","分享到 LINE、Facebook 時顯示標題、說明與圖片。"],
+["twitter","Twitter Card","有設定 twitter:card","分享到 X（Twitter）時的呈現方式。"],
+["jsonld","JSON-LD 結構化資料","至少一組且 JSON 格式正確","用機器可讀格式宣告商家、服務、問答等資料。"],
+["semantic","語意化標籤","header/nav/main/footer/section 等齊全","幫助爬蟲分辨導覽、主內容與頁尾。"],
+["links","連結數量","至少 5 個連結","內部連結幫助爬蟲發現其他頁面。"],
+["content","內容長度","可見文字至少 800 字","內容太少，搜尋引擎與 AI 難以判斷主題（純 JS 渲染站需注意）。"]
+],
+geo:[
+["entity","實體宣告（你是誰）","JSON-LD 宣告 Organization/LocalBusiness 等類型與名稱","AI 要先認定「這是誰」才敢推薦；名稱、類型要明確。"],
+["schemaRich","商家資料完整度","JSON-LD 含電話/地址/服務地區/營業時間/sameAs 等多項","資料越齊，AI 回答「在哪、怎麼聯絡」時越能引用你。"],
+["faq","FAQ 問答結構","有 FAQPage 結構化資料或問答區塊","AI 回答問題時最愛直接引用現成問答。"],
+["answerStruct","可擷取結構（清單/表格）","至少 3 個清單或表格","條列與表格是 AI 最容易整段搬走引用的格式。"],
+["qHeadings","問句式小標題","至少 3 個問句標題","對應使用者向 AI 提問的方式，提高被選中機率。"],
+["contact","聯絡資訊可見性","電話、Email、地址出現在頁面文字中","AI 推薦在地商家時需要聯絡方式，只放圖片裡等於沒有。"],
+["authorDate","作者與日期","有作者與發布/更新日期","可信度訊號：誰寫的、什麼時候寫的。"],
+["citations","外部引用連結","至少 3 個外部連結","引用權威來源顯示內容有依據。"],
+["depth","內容深度","至少 8 段、1500 字以上","內容太薄，AI 沒有足夠材料可引用。"],
+["aiCrawlers","AI 爬蟲通行（robots.txt）","未封鎖 GPTBot/ClaudeBot/PerplexityBot 等","robots.txt 擋掉 AI 爬蟲，AI 就讀不到你的網站。"],
+["llms","llms.txt","網站根目錄有 llms.txt","新興慣例：給 AI 的網站導覽檔，有加分、沒有不扣重分。"]
+]};
+
+function renderItems(elId,defs){
+  var rows=defs.map(function(d){
+    return "<tr><td data-k='項目'><b>"+esc(d[1])+"</b></td><td data-k='及格標準'>"+esc(d[2])+
+      "</td><td data-k='為什麼重要'>"+esc(d[3])+"</td></tr>"}).join("");
+  $("#"+elId).innerHTML="<table class='resp'><tr><th style='width:230px'>項目</th>"+
+    "<th style='width:300px'>及格標準</th><th>為什麼重要</th></tr>"+rows+"</table>";
+}
+renderItems("seoItems",ITEM_DEFS.seo);
+renderItems("geoItems",ITEM_DEFS.geo);
+
+/* ---------- 檢測引擎 ---------- */
+function analyze(html,opts){
+  opts=opts||{};
+  var doc=new DOMParser().parseFromString(html,"text/html");
+  var checks={seo:[],geo:[]};
+  function add(group,id,name,status,points,max,found,fix){
+    checks[group].push({id:id,name:name,status:status,points:points,max:max,found:found||"",fix:fix||""});
+  }
+  function meta(sel){var m=doc.querySelector(sel);return m?(m.getAttribute("content")||"").trim():""}
+  var bodyText=(doc.body?doc.body.textContent:"").replace(/\s+/g," ").trim();
+  var title=(doc.title||"").trim();
+
+  /* SEO */
+  if(!title)add("seo","title","網頁標題 Title","fail",0,10,"找不到 <title>","加上標題，格式建議「服務/主題｜品牌名 地區」，10–60 字。");
+  else if(title.length<10)add("seo","title","網頁標題 Title","warn",5,10,"標題只有 "+title.length+" 字："+title,"標題太短，補上服務與地區關鍵字，拉到 15 字以上。");
+  else if(title.length>60)add("seo","title","網頁標題 Title","warn",6,10,"標題 "+title.length+" 字："+clip(title,70),"標題超過 60 字會被搜尋結果截斷，精簡到 60 字內。");
+  else add("seo","title","網頁標題 Title","pass",10,10,title+"（"+title.length+" 字）");
+
+  var desc=meta('meta[name="description"]');
+  if(!desc)add("seo","desc","Meta 描述 Description","fail",0,10,"沒有 meta description","補上一段 50–170 字的描述，寫清楚服務、地區與特色。");
+  else if(desc.length<50)add("seo","desc","Meta 描述 Description","warn",5,10,"描述只有 "+desc.length+" 字："+desc,"描述太短，補到 50 字以上，把服務與地區寫進去。");
+  else if(desc.length>170)add("seo","desc","Meta 描述 Description","warn",6,10,"描述 "+desc.length+" 字","描述超過 170 字會被截斷，精簡重點。");
+  else add("seo","desc","Meta 描述 Description","pass",10,10,clip(desc,90)+"（"+desc.length+" 字）");
+
+  var vp=meta('meta[name="viewport"]');
+  if(/width\s*=\s*device-width/.test(vp))add("seo","viewport","行動裝置 Viewport","pass",5,5,vp);
+  else add("seo","viewport","行動裝置 Viewport","fail",0,5,vp?("設定不完整："+vp):"沒有 viewport 設定",'加上 <meta name="viewport" content="width=device-width, initial-scale=1">。');
+
+  var charset=doc.querySelector("meta[charset]");
+  var charsetVal=charset?(charset.getAttribute("charset")||""):"";
+  if(!charsetVal){var he=doc.querySelector('meta[http-equiv="Content-Type"]');
+    if(he&&/charset=([\w-]+)/i.test(he.getAttribute("content")||""))charsetVal=RegExp.$1;}
+  if(charsetVal)add("seo","charset","字元編碼 Charset","pass",4,4,charsetVal);
+  else add("seo","charset","字元編碼 Charset","fail",0,4,"未宣告編碼",'在 head 最前面加 <meta charset="utf-8">。');
+
+  var lang=doc.documentElement.getAttribute("lang")||"";
+  if(lang)add("seo","lang","語言宣告 Lang","pass",4,4,lang);
+  else add("seo","lang","語言宣告 Lang","fail",0,4,"html 標籤沒有 lang 屬性",'改成 <html lang="zh-Hant-TW">。');
+
+  var canon=doc.querySelector('link[rel="canonical"]');
+  var canonHref=canon?(canon.getAttribute("href")||""):"";
+  if(/^https?:\/\//.test(canonHref))add("seo","canonical","標準網址 Canonical","pass",7,7,canonHref);
+  else if(canonHref)add("seo","canonical","標準網址 Canonical","warn",4,7,"canonical 是相對路徑："+canonHref,"canonical 建議寫完整網址（含 https:// 與網域）。");
+  else add("seo","canonical","標準網址 Canonical","fail",0,7,"沒有 canonical",'加上 <link rel="canonical" href="本頁正式網址">。');
+
+  var robotsMeta=meta('meta[name="robots"]');
+  if(/noindex/i.test(robotsMeta))add("seo","robotsMeta","Robots 標籤","fail",0,6,"設定為："+robotsMeta,"這頁被設定 noindex，不會出現在搜尋結果。若非刻意，立刻移除。");
+  else if(robotsMeta)add("seo","robotsMeta","Robots 標籤","pass",6,6,robotsMeta);
+  else add("seo","robotsMeta","Robots 標籤","warn",4,6,"未設定（預設可被索引）",'建議明確加上 <meta name="robots" content="index,follow">。');
+
+  var hreflangs=$$('link[rel="alternate"][hreflang]',doc);
+  if(hreflangs.length)add("seo","hreflang","多語言 Hreflang","pass",4,4,
+    hreflangs.map(function(l){return l.getAttribute("hreflang")}).join("、"));
+  else add("seo","hreflang","多語言 Hreflang","warn",2,4,"未設定","單一語言網站可以省略；若有多語版本，必須補 hreflang 對應。");
+
+  var favicon=doc.querySelector('link[rel~="icon"]');
+  if(favicon)add("seo","favicon","網站圖示 Favicon","pass",3,3,clip(favicon.getAttribute("href")||"",60));
+  else add("seo","favicon","網站圖示 Favicon","fail",0,3,"沒有 favicon","補上品牌圖示，搜尋結果會顯示。");
+
+  var h1s=$$("h1",doc).map(function(h){return h.textContent.trim()}).filter(Boolean);
+  if(h1s.length===1)add("seo","h1","H1 主標題","pass",9,9,clip(h1s[0],70));
+  else if(h1s.length>1)add("seo","h1","H1 主標題","warn",5,9,"有 "+h1s.length+" 個 H1："+clip(h1s.join(" / "),80),"一頁保留一個 H1，其餘降為 H2。");
+  else add("seo","h1","H1 主標題","fail",0,9,"找不到 H1（或 H1 是空的）","加上一個 H1，寫本頁主題，不要只放圖片或 Logo。");
+
+  var h2n=$$("h2",doc).length,h3n=$$("h3",doc).length;
+  if(h2n>=2)add("seo","headings","標題階層 H2/H3","pass",7,7,"H2 × "+h2n+"、H3 × "+h3n);
+  else if(h2n===1)add("seo","headings","標題階層 H2/H3","warn",4,7,"只有 1 個 H2","內容分段用 H2 標題，至少兩段以上。");
+  else add("seo","headings","標題階層 H2/H3","fail",0,7,"沒有 H2","用 H2 把內容分段，搜尋引擎與 AI 才好理解結構。");
+
+  var imgs=$$("img",doc);
+  if(!imgs.length)add("seo","imgAlt","圖片替代文字 Alt","na",0,0,"本頁沒有圖片，不計分","");
+  else{
+    var withAlt=imgs.filter(function(i){return (i.getAttribute("alt")||"").trim()}).length;
+    var pct=Math.round(withAlt/imgs.length*100);
+    if(pct>=90)add("seo","imgAlt","圖片替代文字 Alt","pass",8,8,withAlt+"/"+imgs.length+" 張有 alt（"+pct+"%）");
+    else if(pct>=50)add("seo","imgAlt","圖片替代文字 Alt","warn",4,8,withAlt+"/"+imgs.length+" 張有 alt（"+pct+"%）","幫每張圖補 alt，描述圖片內容，不要塞關鍵字。");
+    else add("seo","imgAlt","圖片替代文字 Alt","fail",1,8,"只有 "+withAlt+"/"+imgs.length+" 張有 alt（"+pct+"%）","圖片幾乎都沒 alt，逐張補上內容描述。");
+  }
+
+  var ogKeys=["og:title","og:description","og:image","og:type","og:site_name"];
+  var ogHave=ogKeys.filter(function(k){return meta('meta[property="'+k+'"]')});
+  var ogMiss=ogKeys.filter(function(k){return ogHave.indexOf(k)<0});
+  if(ogHave.length===5)add("seo","og","OG 分享標籤","pass",9,9,"五項齊全："+ogKeys.join("、"));
+  else if(ogHave.length>=3)add("seo","og","OG 分享標籤","warn",6,9,"缺："+ogMiss.join("、"),"補齊缺少的 OG 標籤，分享到 LINE/Facebook 才有完整呈現。");
+  else if(ogHave.length>=1)add("seo","og","OG 分享標籤","warn",3,9,"只有："+ogHave.join("、")+"；缺："+ogMiss.join("、"),"OG 標籤大量缺失，逐項補齊。");
+  else add("seo","og","OG 分享標籤","fail",0,9,"完全沒有 OG 標籤","補上 og:title、og:description、og:image、og:type、og:site_name。");
+
+  var tw=meta('meta[name="twitter:card"]');
+  if(tw)add("seo","twitter","Twitter Card","pass",4,4,tw);
+  else add("seo","twitter","Twitter Card","warn",1,4,"未設定",'加上 <meta name="twitter:card" content="summary_large_image">。');
+
+  /* JSON-LD 解析（SEO 與 GEO 共用） */
+  var ldScripts=$$('script[type="application/ld+json"]',doc);
+  var ldObjects=[],ldInvalid=0;
+  function collect(o){
+    if(Array.isArray(o)){o.forEach(collect);return}
+    if(o&&typeof o==="object"){
+      if(o["@graph"])collect(o["@graph"]);
+      if(o["@type"])ldObjects.push(o);
+    }
+  }
+  ldScripts.forEach(function(s){
+    try{collect(JSON.parse(s.textContent))}catch(e){ldInvalid++}
+  });
+  var ldTypes=ldObjects.map(function(o){return [].concat(o["@type"]).join("/")});
+  if(ldObjects.length)add("seo","jsonld","JSON-LD 結構化資料","pass",9,9,
+    ldObjects.length+" 組有效，類型："+clip(ldTypes.join("、"),90)+(ldInvalid?"（另有 "+ldInvalid+" 組格式錯誤）":""));
+  else if(ldScripts.length)add("seo","jsonld","JSON-LD 結構化資料","warn",3,9,"有 JSON-LD 但格式錯誤，無法解析","檢查 JSON 語法（逗號、引號），可用 Google 複合式搜尋結果測試驗證。");
+  else add("seo","jsonld","JSON-LD 結構化資料","fail",0,9,"沒有 JSON-LD","至少補一組 Organization/LocalBusiness 或 WebSite 結構化資料。");
+
+  var semTags=["header","nav","main","footer","article","section"].filter(function(t){return doc.querySelector(t)});
+  if(semTags.length>=4)add("seo","semantic","語意化標籤","pass",6,6,"使用："+semTags.join("、"));
+  else if(semTags.length>=2)add("seo","semantic","語意化標籤","warn",4,6,"只用："+semTags.join("、"),"補上 header/nav/main/footer 等語意標籤。");
+  else add("seo","semantic","語意化標籤","fail",1,6,"幾乎全是 div","改用 header/nav/main/section/footer 標示版面區塊。");
+
+  var links=$$("a[href]",doc).map(function(a){return a.getAttribute("href")||""})
+    .filter(function(h){return h&&h.indexOf("javascript:")!==0});
+  var extLinks=links.filter(function(h){
+    if(!/^https?:\/\//.test(h))return false;
+    if(opts.host){try{return new URL(h).host!==opts.host}catch(e){return false}}
+    return true;
+  });
+  if(links.length>=5)add("seo","links","連結數量","pass",6,6,"共 "+links.length+" 個連結");
+  else if(links.length>=1)add("seo","links","連結數量","warn",3,6,"只有 "+links.length+" 個連結","補上站內頁面連結，幫助爬蟲發現其他頁面。");
+  else add("seo","links","連結數量","fail",0,6,"沒有任何連結","頁面孤立，補上導覽與相關頁面連結。");
+
+  if(bodyText.length>=800)add("seo","content","內容長度","pass",6,6,"可見文字約 "+bodyText.length+" 字");
+  else if(bodyText.length>=300)add("seo","content","內容長度","warn",4,6,"可見文字約 "+bodyText.length+" 字","內容偏薄，補上服務說明、流程、常見問題。");
+  else if(bodyText.length>=100)add("seo","content","內容長度","warn",2,6,"可見文字約 "+bodyText.length+" 字","內容太少；若是 JS 動態渲染站，爬蟲可能讀不到內容，需做預渲染。");
+  else add("seo","content","內容長度","fail",0,6,"可見文字只有約 "+bodyText.length+" 字","幾乎沒有文字內容，搜尋引擎與 AI 無法判斷主題。");
+
+  /* GEO */
+  var ORG_TYPES=["Organization","LocalBusiness","Corporation","Person","ProfessionalService",
+    "Store","Restaurant","MedicalBusiness","LegalService","AccountingService","HomeAndConstructionBusiness"];
+  var orgObj=null,anyNamed=null;
+  ldObjects.forEach(function(o){
+    var types=[].concat(o["@type"]);
+    if(types.some(function(t){return ORG_TYPES.indexOf(t)>=0})&&o.name&&!orgObj)orgObj=o;
+    if(o.name&&!anyNamed)anyNamed=o;
+  });
+  var siteName=meta('meta[property="og:site_name"]');
+  if(orgObj)add("geo","entity","實體宣告（你是誰）","pass",12,12,
+    [].concat(orgObj["@type"]).join("/")+"："+clip(orgObj.name,60));
+  else if(anyNamed)add("geo","entity","實體宣告（你是誰）","warn",8,12,
+    "JSON-LD 有名稱（"+clip(anyNamed.name,50)+"）但缺商家/組織類型","補一組 Organization 或 LocalBusiness，宣告品牌與服務。");
+  else if(siteName)add("geo","entity","實體宣告（你是誰）","warn",5,12,
+    "只有 og:site_name："+siteName,"補 JSON-LD 商家宣告，AI 才敢認定你的身分。");
+  else add("geo","entity","實體宣告（你是誰）","fail",0,12,"找不到品牌/商家宣告","補 og:site_name 與 Organization/LocalBusiness JSON-LD。");
+
+  var RICH=["telephone","address","areaServed","openingHours","openingHoursSpecification",
+    "sameAs","geo","priceRange","hasOfferCatalog","makesOffer","email","url","logo","image","description"];
+  var richHave=[];
+  ldObjects.forEach(function(o){RICH.forEach(function(k){
+    if(o[k]!=null&&richHave.indexOf(k)<0)richHave.push(k)})});
+  if(richHave.length>=5)add("geo","schemaRich","商家資料完整度","pass",12,12,"JSON-LD 含："+richHave.join("、"));
+  else if(richHave.length>=3)add("geo","schemaRich","商家資料完整度","warn",8,12,"JSON-LD 含："+richHave.join("、"),
+    "再補電話、地址、服務地區、營業時間、sameAs（社群/商家檔案連結）。");
+  else if(richHave.length>=1)add("geo","schemaRich","商家資料完整度","warn",5,12,"JSON-LD 只含："+richHave.join("、"),
+    "商家資料太少，補電話、地址、服務地區、營業時間與 sameAs。");
+  else add("geo","schemaRich","商家資料完整度","fail",0,12,"JSON-LD 沒有商家資料欄位",
+    "建立 LocalBusiness/Organization JSON-LD，填電話、地址、地區、營業時間、sameAs。");
+
+  var hasFaqSchema=ldTypes.some(function(t){return /FAQPage/.test(t)});
+  var headings=$$("h2,h3,h4",doc).map(function(h){return h.textContent.trim()});
+  var qHeadings=headings.filter(function(h){
+    return /[？?]/.test(h)||/(如何|怎麼|什麼|多少|哪裡|哪家|為什麼|可以嗎|需要嗎)/.test(h)});
+  var detailsN=$$("details",doc).length;
+  if(hasFaqSchema)add("geo","faq","FAQ 問答結構","pass",12,12,"有 FAQPage 結構化資料");
+  else if(qHeadings.length>=3||detailsN>=3)add("geo","faq","FAQ 問答結構","warn",8,12,
+    "有問答內容（問句標題 "+qHeadings.length+" 個、展開區塊 "+detailsN+" 個）但缺 FAQPage 標記",
+    "把現有問答補上 FAQPage JSON-LD，AI 更容易整組引用。");
+  else if(qHeadings.length>=1||detailsN>=1)add("geo","faq","FAQ 問答結構","warn",5,12,"只有少量問答內容",
+    "整理 5–8 個客人常問的問題，寫成問答區塊並加 FAQPage 標記。");
+  else add("geo","faq","FAQ 問答結構","fail",0,12,"沒有 FAQ 問答","新增常見問題區塊（價格、流程、地區、保固等）並加 FAQPage JSON-LD。");
+
+  var listN=$$("ul,ol",doc).length,tableN=$$("table",doc).length;
+  if(listN+tableN>=3)add("geo","answerStruct","可擷取結構（清單/表格）","pass",10,10,"清單 × "+listN+"、表格 × "+tableN);
+  else if(listN+tableN>=1)add("geo","answerStruct","可擷取結構（清單/表格）","warn",6,10,"清單 × "+listN+"、表格 × "+tableN,
+    "把服務項目、價格、流程改成清單或表格，AI 好擷取。");
+  else add("geo","answerStruct","可擷取結構（清單/表格）","fail",0,10,"沒有清單也沒有表格",
+    "重要資訊用清單/表格呈現，不要全擠在段落裡。");
+
+  if(qHeadings.length>=3)add("geo","qHeadings","問句式小標題","pass",8,8,qHeadings.length+" 個，例如："+clip(qHeadings[0],50));
+  else if(qHeadings.length>=1)add("geo","qHeadings","問句式小標題","warn",5,8,"只有 "+qHeadings.length+" 個",
+    "把小標題改成客人會問 AI 的問句，例如「除甲醛要多少錢？」。");
+  else add("geo","qHeadings","問句式小標題","fail",0,8,"沒有問句標題",
+    "用問句當小標題，底下第一段直接給答案。");
+
+  var hasPhone=/(09\d{2}[- ]?\d{3}[- ]?\d{3})|(0\d{1,2}[- ]\d{3,4}[- ]\d{4})/.test(bodyText)||
+    ldObjects.some(function(o){return !!o.telephone});
+  var hasEmail=/[\w.+-]+@[\w-]+\.[\w.]+/.test(bodyText)||ldObjects.some(function(o){return !!o.email});
+  var hasAddr=/(路|街|巷|號|樓|市|區|鄉|鎮)/.test(bodyText)&&
+    /(地址|服務地區|服務範圍|位於|門市)/.test(bodyText)||
+    ldObjects.some(function(o){return !!o.address||!!o.areaServed});
+  var contactHave=[hasPhone?"電話":null,hasEmail?"Email":null,hasAddr?"地址/服務地區":null].filter(Boolean);
+  if(contactHave.length===3)add("geo","contact","聯絡資訊可見性","pass",12,12,"電話、Email、地址/服務地區都找得到");
+  else if(contactHave.length===2)add("geo","contact","聯絡資訊可見性","warn",9,12,"有："+contactHave.join("、"),
+    "補齊缺少的聯絡資訊，並確保是文字（不是圖片）。");
+  else if(contactHave.length===1)add("geo","contact","聯絡資訊可見性","warn",5,12,"只有："+contactHave.join("、"),
+    "電話、地址/服務地區要寫在頁面文字裡，AI 推薦時才引用得到。");
+  else add("geo","contact","聯絡資訊可見性","fail",0,12,"找不到電話、Email、地址",
+    "把電話、服務地區、地址寫成文字放在頁面與 JSON-LD 裡。");
+
+  var hasAuthor=!!meta('meta[name="author"]')||ldObjects.some(function(o){return !!o.author});
+  var hasDate=!!(meta('meta[property="article:published_time"]')||meta('meta[property="article:modified_time"]')||
+    doc.querySelector("time[datetime]")||ldObjects.some(function(o){return o.datePublished||o.dateModified}));
+  if(hasAuthor&&hasDate)add("geo","authorDate","作者與日期","pass",8,8,"作者與日期都有");
+  else if(hasAuthor||hasDate)add("geo","authorDate","作者與日期","warn",5,8,hasAuthor?"有作者、缺日期":"有日期、缺作者",
+    "補齊作者與發布/更新日期，提高可信度。");
+  else add("geo","authorDate","作者與日期","fail",0,8,"沒有作者也沒有日期",
+    "標明作者（或公司）與更新日期，AI 比較敢引用。");
+
+  if(extLinks.length>=3)add("geo","citations","外部引用連結","pass",8,8,"外部連結 "+extLinks.length+" 個");
+  else if(extLinks.length>=1)add("geo","citations","外部引用連結","warn",5,8,"外部連結只有 "+extLinks.length+" 個",
+    "適度引用權威來源（政府、產業公會、原廠）並連結出去。");
+  else add("geo","citations","外部引用連結","warn",2,8,"沒有外部連結",
+    "內容若涉及法規、數據，引用並連結權威來源。");
+
+  var pN=$$("p",doc).filter(function(p){return p.textContent.trim().length>=20}).length;
+  if(pN>=8&&bodyText.length>=1500)add("geo","depth","內容深度","pass",10,10,"段落 "+pN+" 段、文字約 "+bodyText.length+" 字");
+  else if(pN>=4||bodyText.length>=800)add("geo","depth","內容深度","warn",6,10,"段落 "+pN+" 段、文字約 "+bodyText.length+" 字",
+    "再補服務細節、流程、價格說明與問答，讓 AI 有材料可引用。");
+  else add("geo","depth","內容深度","fail",1,10,"段落 "+pN+" 段、文字約 "+bodyText.length+" 字",
+    "內容太薄。把服務、流程、價格、地區、問答寫完整。");
+
+  if(opts.robots&&opts.robots.state==="ok"){
+    var rt=opts.robots.text||"";
+    var bots=["GPTBot","ClaudeBot","PerplexityBot","CCBot","Google-Extended","anthropic-ai","Bytespider"];
+    var blocked=bots.filter(function(b){
+      var re=new RegExp("User-agent:\\s*"+b+"[\\s\\S]*?(?=User-agent:|$)","i");
+      var m=rt.match(re);return m&&/Disallow:\s*\/\s*($|\n)/.test(m[0]);
+    });
+    if(blocked.length)add("geo","aiCrawlers","AI 爬蟲通行（robots.txt）","fail",0,8,
+      "robots.txt 封鎖了："+blocked.join("、"),"若希望被 AI 引用，解除對這些 AI 爬蟲的封鎖。");
+    else add("geo","aiCrawlers","AI 爬蟲通行（robots.txt）","pass",8,8,"robots.txt 未封鎖主要 AI 爬蟲");
+  }else if(opts.robots&&opts.robots.state==="missing"){
+    add("geo","aiCrawlers","AI 爬蟲通行（robots.txt）","warn",5,8,"找不到 robots.txt（預設全部通行）",
+      "建議建立 robots.txt 明確允許爬蟲並指向 sitemap。");
+  }else{
+    add("geo","aiCrawlers","AI 爬蟲通行（robots.txt）","na",0,0,"無法從原始碼判定（需網址模式且抓取成功），不計分","");
+  }
+
+  if(opts.llms&&opts.llms.state==="ok")add("geo","llms","llms.txt","pass",4,4,"網站根目錄有 llms.txt");
+  else if(opts.llms&&opts.llms.state==="missing")add("geo","llms","llms.txt","warn",1,4,"沒有 llms.txt",
+    "可選加分項：在根目錄放 llms.txt，列出重要頁面給 AI 導覽。");
+  else add("geo","llms","llms.txt","na",0,0,"無法從原始碼判定，不計分","");
+
+  function score(list){
+    var earned=0,max=0;
+    list.forEach(function(c){if(c.status!=="na"){earned+=c.points;max+=c.max}});
+    return {earned:earned,max:max,pct:max?Math.round(earned/max*100):0,checks:list};
+  }
+  return {title:title,seo:score(checks.seo),geo:score(checks.geo),
+    source:opts.source||"",url:opts.url||""};
+}
+
+/* ---------- 結果呈現 ---------- */
+var lastResult=null,lastReport="";
+function verdict(pct){
+  if(pct>=85)return "條件齊備";
+  if(pct>=65)return "基礎不錯，補幾項關鍵缺漏";
+  if(pct>=40)return "明顯不足，優先補紅色項目";
+  return "大量缺失，建議整站健檢";
+}
+var STATUS_TXT={pass:"通過",warn:"待改善",fail:"缺失",na:"無法判定"};
+var STATUS_ORDER={fail:0,warn:1,pass:2,na:3};
+function checkListHTML(list){
+  var sorted=list.slice().sort(function(a,b){return STATUS_ORDER[a.status]-STATUS_ORDER[b.status]});
+  return "<div class='check-list'>"+sorted.map(function(c){
+    return "<div class='check'><div class='st'><span class='chip "+c.status+"'>"+STATUS_TXT[c.status]+"</span></div>"+
+      "<div><div class='t'>"+esc(c.name)+"</div>"+
+      (c.found?"<div class='found'>"+esc(c.found)+"</div>":"")+
+      (c.fix?"<div class='fix'><b>怎麼補：</b>"+esc(c.fix)+"</div>":"")+
+      "</div></div>"}).join("")+"</div>";
+}
+function counts(list){
+  var n={pass:0,warn:0,fail:0,na:0};
+  list.forEach(function(c){n[c.status]++});return n;
+}
+function buildReport(r){
+  var lines=[];
+  lines.push("【GEO / SEO 免費檢測報告】");
+  lines.push("檢測對象："+(r.url||r.source||"貼上的 HTML 原始碼"));
+  if(r.title)lines.push("頁面標題："+r.title);
+  lines.push("SEO 分數："+r.seo.pct+" 分（"+verdict(r.seo.pct)+"）");
+  lines.push("GEO 分數："+r.geo.pct+" 分（"+verdict(r.geo.pct)+"）");
+  lines.push("說明：分數代表網站條件齊備程度，不保證排名或 AI 引用。");
+  [["SEO 逐項結果",r.seo.checks],["GEO 逐項結果（AI 引用友善度）",r.geo.checks]].forEach(function(g){
+    lines.push("");lines.push("== "+g[0]+" ==");
+    g[1].slice().sort(function(a,b){return STATUS_ORDER[a.status]-STATUS_ORDER[b.status]})
+      .forEach(function(c){
+        lines.push("["+STATUS_TXT[c.status]+"] "+c.name+(c.found?"｜"+c.found:""));
+        if(c.fix)lines.push("  怎麼補："+c.fix);
+      });
+  });
+  return lines.join("\n");
+}
+function renderResult(r){
+  lastResult=r;lastReport=buildReport(r);
+  var sc=counts(r.seo.checks),gc=counts(r.geo.checks);
+  var html=
+  "<h2 class='sec' style='margin-top:0'>檢測結果</h2><div class='rule'></div>"+
+  "<p class='score-meta'>檢測對象："+esc(r.url||r.source||"貼上的 HTML 原始碼")+
+    (r.title?"｜頁面標題："+esc(clip(r.title,60)):"")+"</p>"+
+  "<div class='score-grid' style='margin-top:14px'>"+
+    "<div class='score-card'><div class='name'>SEO 分數</div>"+
+      "<div class='num'>"+r.seo.pct+"<small> / 100</small></div>"+
+      "<div class='bar'><i style='width:"+r.seo.pct+"%'></i></div>"+
+      "<div class='verdict'>"+verdict(r.seo.pct)+"</div>"+
+      "<div class='score-meta'>通過 "+sc.pass+" 項 · 待改善 "+sc.warn+" 項 · 缺失 "+sc.fail+" 項"+
+      (sc.na?" · 無法判定 "+sc.na+" 項":"")+"</div></div>"+
+    "<div class='score-card geo'><div class='name'>GEO 分數（AI 引用友善度）</div>"+
+      "<div class='num'>"+r.geo.pct+"<small> / 100</small></div>"+
+      "<div class='bar'><i style='width:"+r.geo.pct+"%'></i></div>"+
+      "<div class='verdict'>"+verdict(r.geo.pct)+"</div>"+
+      "<div class='score-meta'>通過 "+gc.pass+" 項 · 待改善 "+gc.warn+" 項 · 缺失 "+gc.fail+" 項"+
+      (gc.na?" · 無法判定 "+gc.na+" 項":"")+"</div></div>"+
+  "</div>"+
+  "<div class='btn-row'>"+
+    "<button class='btn' type='button' id='copyReport'>複製完整報告</button>"+
+    "<button class='btn ghost' type='button' id='dlReport'>下載報告（文字檔）</button>"+
+    "<button class='btn amber' type='button' id='toContact'>帶著報告聯絡我們</button>"+
+  "</div><p class='hint' id='reportHint' aria-live='polite'></p>"+
+  "<div class='check-group'><h3>SEO 逐項清單 <span class='chip fail'>缺失 "+sc.fail+"</span>"+
+    "<span class='chip warn'>待改善 "+sc.warn+"</span><span class='chip pass'>通過 "+sc.pass+"</span></h3>"+
+    checkListHTML(r.seo.checks)+"</div>"+
+  "<div class='check-group'><h3>GEO 逐項清單（AI 引用友善度） <span class='chip fail'>缺失 "+gc.fail+"</span>"+
+    "<span class='chip warn'>待改善 "+gc.warn+"</span><span class='chip pass'>通過 "+gc.pass+"</span></h3>"+
+    checkListHTML(r.geo.checks)+"</div>"+
+  "<p class='hint' style='margin-top:14px'>提醒：分數只代表網站本身條件。AI 是否引用你，還看內容品質與第三方提及（Google 商家、評價、目錄、社群）。</p>";
+  var box=$("#result");box.innerHTML=html;
+  box.scrollIntoView({behavior:"smooth",block:"start"});
+  $("#copyReport").addEventListener("click",function(){copyText(lastReport,$("#reportHint"),"報告已複製，可貼到 LINE 或 Email。")});
+  $("#dlReport").addEventListener("click",function(){download("geo-seo-report.txt",lastReport)});
+  $("#toContact").addEventListener("click",function(){
+    attachToLead();showPage("contact");
+  });
+  updateLead();
+}
+function copyText(text,hintEl,okMsg){
+  function done(){if(hintEl)hintEl.textContent=okMsg}
+  function fallback(){
+    var ta=document.createElement("textarea");ta.value=text;
+    ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);
+    ta.select();try{document.execCommand("copy");done()}
+    catch(e){if(hintEl)hintEl.textContent="複製失敗，請手動全選複製。"}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,fallback);
+  }else fallback();
+}
+function download(name,text){
+  var blob=new Blob([text],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},400);
+}
+
+/* ---------- 檢測操作 ---------- */
+var msgBox=$("#detectorMsg");
+function setMsg(html){msgBox.innerHTML=html||""}
+function setMode(mode){
+  var isUrl=mode==="url";
+  $("#modeUrlBtn").setAttribute("aria-pressed",isUrl?"true":"false");
+  $("#modeHtmlBtn").setAttribute("aria-pressed",isUrl?"false":"true");
+  $("#urlForm").hidden=!isUrl;$("#htmlForm").hidden=isUrl;
+}
+$("#modeUrlBtn").addEventListener("click",function(){setMode("url")});
+$("#modeHtmlBtn").addEventListener("click",function(){setMode("html")});
+$("#clearHtml").addEventListener("click",function(){$("#htmlInput").value="";setMsg("")});
+
+function runHtml(html,source){
+  if(!html||html.trim().length<50||html.indexOf("<")<0){
+    setMsg("<div class='notice red'><b>原始碼看起來不完整。</b>請確認有貼上完整 HTML（包含 &lt;head&gt; 區段），再試一次。</div>");
+    return;
+  }
+  setMsg("<p class='hint'><span class='spin'></span>解析中…</p>");
+  setTimeout(function(){
+    try{
+      var r=analyze(html,{source:source});
+      setMsg("");
+      renderResult(r);
+    }catch(e){
+      setMsg("<div class='notice red'><b>解析失敗。</b>原始碼可能不完整，請重新全選複製後再貼一次。</div>");
+    }
+  },60);
+}
+$("#htmlForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  runHtml($("#htmlInput").value,"貼上的 HTML 原始碼");
+});
+
+function fetchWithTimeout(url,ms){
+  var ctrl=("AbortController" in window)?new AbortController():null;
+  var timer=ctrl?setTimeout(function(){ctrl.abort()},ms):null;
+  return fetch(url,ctrl?{signal:ctrl.signal}:{}).then(function(res){
+    if(timer)clearTimeout(timer);return res;
+  },function(err){if(timer)clearTimeout(timer);throw err});
+}
+$("#urlForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var raw=$("#urlInput").value.trim();
+  if(!raw){setMsg("<div class='notice red'>請先輸入網址。</div>");return}
+  if(!/^https?:\/\//i.test(raw))raw="https://"+raw;
+  var u;
+  try{u=new URL(raw)}catch(err){
+    setMsg("<div class='notice red'><b>網址格式不正確。</b>請輸入完整網址，例如 https://example.com.tw</div>");return;
+  }
+  var btn=$("#urlGo");btn.disabled=true;
+  setMsg("<p class='hint'><span class='spin'></span>正在抓取 "+esc(u.href)+" …</p>");
+  fetchWithTimeout(u.href,12000).then(function(res){
+    if(!res.ok)throw new Error("HTTP "+res.status);
+    return res.text();
+  }).then(function(html){
+    /* 順手抓 robots.txt 與 llms.txt（抓不到就標無法判定） */
+    function probe(path){
+      return fetchWithTimeout(u.origin+path,5000).then(function(res){
+        if(res.status===404)return {state:"missing"};
+        if(!res.ok)return {state:"unknown"};
+        return res.text().then(function(t){return {state:"ok",text:t}});
+      }).catch(function(){return {state:"unknown"}});
+    }
+    return Promise.all([probe("/robots.txt"),probe("/llms.txt")]).then(function(extra){
+      btn.disabled=false;setMsg("");
+      renderResult(analyze(html,{url:u.href,host:u.host,robots:extra[0],llms:extra[1]}));
+    });
+  }).catch(function(err){
+    btn.disabled=false;
+    setMsg("<div class='notice'><b>瀏覽器抓不到這個網站，這不代表網站有問題。</b>"+
+      "多數網站基於 CORS 安全政策，不允許其他網站的瀏覽器直接抓取內容（錯誤訊息："+esc(err&&err.message?err.message:"抓取失敗")+"）。"+
+      "我們不會因此給你一個假分數，請改用貼上原始碼模式，一樣準："+
+      "<ol><li>用電腦瀏覽器開啟你的網站</li>"+
+      "<li>按 <b>Ctrl+U</b>（Mac：⌥⌘U）檢視原始碼</li>"+
+      "<li>全選（Ctrl+A）複製，貼到下方欄位檢測</li></ol>"+
+      "<div class='btn-row'><button class='btn' type='button' id='switchPaste'>改用貼上原始碼檢測</button></div></div>");
+    var sw=$("#switchPaste");
+    if(sw)sw.addEventListener("click",function(){setMode("html");$("#htmlInput").focus()});
+  });
+});
+
+/* ---------- 示範與自檢 ---------- */
+$("#selfTest").addEventListener("click",function(){
+  runHtml("<!doctype html>\n"+document.documentElement.outerHTML,"本站原始碼（即時）");
+});
+var SAMPLE_GOOD=[
+"<!doctype html>",
+'<html lang="zh-Hant-TW"><head><meta charset="utf-8">',
+'<meta name="viewport" content="width=device-width, initial-scale=1">',
+"<title>大同水電行｜台北水電維修、抓漏、熱水器安裝</title>",
+'<meta name="description" content="大同水電行服務台北市與新北市，水電維修、抓漏防水、熱水器與馬桶安裝，到府估價免費，施工保固一年，電話 0912-345-678。">',
+'<meta name="robots" content="index,follow">',
+'<link rel="canonical" href="https://example.com.tw/">',
+'<link rel="alternate" hreflang="zh-Hant-TW" href="https://example.com.tw/">',
+'<link rel="icon" href="/favicon.ico">',
+'<meta property="og:type" content="website">',
+'<meta property="og:site_name" content="大同水電行">',
+'<meta property="og:title" content="大同水電行｜台北水電維修">',
+'<meta property="og:description" content="台北水電維修、抓漏、熱水器安裝，到府估價免費。">',
+'<meta property="og:image" content="https://example.com.tw/og.jpg">',
+'<meta name="twitter:card" content="summary_large_image">',
+'<meta name="author" content="大同水電行">',
+'<script type="application/ld+json">',
+'{"@context":"https://schema.org","@type":"LocalBusiness","name":"大同水電行",',
+'"telephone":"0912-345-678","email":"service@example.com.tw",',
+'"address":{"@type":"PostalAddress","addressLocality":"台北市","streetAddress":"中山區南京東路二段100號"},',
+'"areaServed":"台北市、新北市","openingHours":"Mo-Sa 08:00-20:00","priceRange":"$$",',
+'"url":"https://example.com.tw/","sameAs":["https://www.facebook.com/example"]}',
+"<\/script>",
+'<script type="application/ld+json">',
+'{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[',
+'{"@type":"Question","name":"水電維修要多少錢？","acceptedAnswer":{"@type":"Answer","text":"基本檢修 800 元起，依現場狀況報價。"}},',
+'{"@type":"Question","name":"抓漏要多久？","acceptedAnswer":{"@type":"Answer","text":"一般 1 到 3 天完成檢測與修補。"}}]}',
+"<\/script></head><body>",
+"<header><nav><a href='/'>首頁</a><a href='/service'>服務項目</a><a href='/price'>價格說明</a><a href='/faq'>常見問題</a><a href='/contact'>聯絡我們</a></nav></header>",
+"<main><h1>台北水電維修與抓漏專家</h1>",
+"<p>大同水電行在台北服務超過十五年，專門處理水管漏水、馬桶堵塞、熱水器故障與電路跳電。我們提供到府免費估價，報價確認後才施工，施工完成保固一年，讓你不用擔心修了又壞。</p>",
+"<h2>我們提供哪些服務？</h2><ul><li>水管漏水檢測與修補</li><li>馬桶、水龍頭更換</li><li>熱水器安裝與維修</li><li>電路檢修與燈具安裝</li></ul>",
+"<h2>水電維修要多少錢？</h2><p>基本檢修費 800 元起，材料另計。我們會先到府確認問題、報價，同意後才施工，不會事後加價。常見項目價格如下表，實際以現場為準。</p>",
+"<table><tr><th>項目</th><th>價格</th></tr><tr><td>水龍頭更換</td><td>1,200 元起</td></tr><tr><td>馬桶疏通</td><td>1,500 元起</td></tr><tr><td>熱水器安裝</td><td>3,500 元起</td></tr></table>",
+"<h2>施工流程是什麼？</h2><ol><li>電話或 LINE 預約</li><li>到府檢測與報價</li><li>確認後施工</li><li>完工測試與保固說明</li></ol>",
+"<h2>為什麼選擇大同水電行？</h2><p>我們是合法登記的水電工程行，師傅均有證照，施工前拍照存證，完工後提供保固卡。參考<a href='https://www.gov.tw/'>政府資訊</a>與<a href='https://zh.wikipedia.org/wiki/水電工'>水電工說明</a>，也歡迎查看<a href='https://www.google.com/maps'>地圖評價</a>。</p>",
+"<p>服務地區包含台北市中山區、大同區、松山區、信義區與新北市板橋區、三重區。急件可當日到府，夜間與假日另有值班師傅。</p>",
+"<p>地址：台北市中山區南京東路二段100號。電話：0912-345-678。Email：service@example.com.tw。營業時間：週一到週六 08:00–20:00。</p>",
+"<p><img src='work.jpg' alt='師傅檢修水管漏水'></p>",
+"<time datetime='2026-12-20'>最後更新：2026 年 12 月 20 日</time>",
+"</main><footer><p>大同水電行 © 2026</p></footer></body></html>"
+].join("\n");
+var SAMPLE_BAD=[
+"<html><head><title>首頁</title></head><body>",
+"<div><div>歡迎光臨</div>",
+"<div>我們提供優質服務，歡迎洽詢。</div>",
+"<img src='a.jpg'><img src='b.jpg'>",
+"</div></body></html>"
+].join("\n");
+$("#sampleGood").addEventListener("click",function(){
+  setMode("html");$("#htmlInput").value=SAMPLE_GOOD;
+  runHtml(SAMPLE_GOOD,"示範原始碼（完整版，虛構商家）");
+});
+$("#sampleBad").addEventListener("click",function(){
+  setMode("html");$("#htmlInput").value=SAMPLE_BAD;
+  runHtml(SAMPLE_BAD,"示範原始碼（缺漏版）");
+});
+
+/* ---------- 聯絡表單 ---------- */
+var reportAttached=false;
+function attachToLead(){
+  if(lastResult){
+    reportAttached=true;
+    $("#attachHint").textContent="已帶入最近檢測結果（SEO "+lastResult.seo.pct+" 分、GEO "+lastResult.geo.pct+" 分）。";
+    if(lastResult.url&&!$("#fSite").value)$("#fSite").value=lastResult.url;
+  }
+  updateLead();
+}
+$("#attachReport").addEventListener("click",function(){
+  if(!lastResult){
+    $("#attachHint").textContent="還沒有檢測結果。請先到首頁檢測，結果會自動帶入。";
+    showPage("home");return;
+  }
+  attachToLead();
+});
+function leadText(){
+  var name=$("#fName").value.trim(),company=$("#fCompany").value.trim(),
+      site=$("#fSite").value.trim(),contact=$("#fContact").value.trim(),
+      need=$("#fNeed").value,msg=$("#fMsg").value.trim();
+  if(!name&&!company&&!site&&!contact&&!msg&&!reportAttached)return "";
+  var lines=["您好，我想諮詢網站 SEO / GEO 服務。",""];
+  if(name)lines.push("姓名/稱呼："+name);
+  if(company)lines.push("公司/店名："+company);
+  if(site)lines.push("現有網站："+site);
+  if(contact)lines.push("回覆方式："+contact);
+  lines.push("需求："+need);
+  if(msg)lines.push("補充說明："+msg);
+  if(reportAttached&&lastResult){
+    lines.push("");
+    lines.push("【附：免費檢測結果】");
+    lines.push("檢測對象："+(lastResult.url||lastResult.source||"貼上的原始碼"));
+    lines.push("SEO 分數："+lastResult.seo.pct+" 分；GEO 分數："+lastResult.geo.pct+" 分");
+    var fails=lastResult.seo.checks.concat(lastResult.geo.checks)
+      .filter(function(c){return c.status==="fail"}).map(function(c){return c.name});
+    if(fails.length)lines.push("主要缺失項目："+fails.join("、"));
+  }
+  return lines.join("\n");
+}
+function updateLead(){
+  var t=leadText();
+  $("#leadOut").textContent=t||"（填寫左邊欄位，這裡會即時產生訊息）";
+}
+["fName","fCompany","fSite","fContact","fNeed","fMsg"].forEach(function(id){
+  $("#"+id).addEventListener("input",updateLead);
+  $("#"+id).addEventListener("change",updateLead);
+});
+$("#copyLead").addEventListener("click",function(){
+  var t=leadText();
+  if(!t){$("#copyHint").textContent="請先填寫姓名與回覆方式，訊息才完整。";return}
+  if(!$("#fName").value.trim()||!$("#fContact").value.trim()){
+    $("#copyHint").textContent="提醒：姓名或回覆方式還沒填，對方可能無法回覆你。訊息已照樣複製。";
+  }
+  copyText(t,$("#copyHint"),"訊息已複製，貼到 LINE、Messenger 或 Email 傳出即可。");
+});
+$("#dlLead").addEventListener("click",function(){
+  var t=leadText();
+  if(!t){$("#copyHint").textContent="請先填寫欄位再下載。";return}
+  download("contact-message.txt",t);
+});
+
+/* ---------- 啟動 ---------- */
+var m=location.hash.match(/^#\/(\w+)/);
+showPage(m?m[1]:"home");
+updateLead();
+})();
+</script>
+</body>
+</html>

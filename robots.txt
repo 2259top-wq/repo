@@ -27,3 +27,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://2259top-wq.github.io/repo/sitemap.xml

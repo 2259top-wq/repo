@@ -1150,7 +1150,50 @@ var SAMPLE_GOOD=[
 "<p>地址：台北市中山區南京東路二段100號。電話：0912-345-678。Email：service@example.com.tw。營業時間：週一到週六 08:00–20:00。</p>",
 "<p><img src='work.jpg' alt='師傅檢修水管漏水'></p>",
 "<time datetime='2026-12-20'>最後更新：2026 年 12 月 20 日</time>",
-"</main><footer><p>大同水電行 © 2026</p></footer></body></html>"
+"</main><footer><p>大同水電行 © 2026</p></footer><style>/* revamp:數據儀表風 */
+:root{--rv-bg:#0b1118;--rv-panel:#121c26;--rv-ink:#e6eef5;--rv-acc:#22c55e;--rv-acc2:#38bdf8}
+body{background:var(--rv-bg)!important;color:var(--rv-ink)!important;font-variant-numeric:tabular-nums}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;background:repeating-linear-gradient(0deg,rgba(56,189,248,.025) 0 1px,transparent 1px 4px)}
+header,nav{background:rgba(11,17,24,.94)!important;border-bottom:1px solid #1e3a4c!important}
+h1,h2{color:#fff!important} h2:before{content:"▸ ";color:var(--rv-acc)}
+.panel,.card,article,section{background:var(--rv-panel)!important;color:var(--rv-ink)!important;border:1px solid #1e3a4c!important;border-radius:6px!important;transition:border-color .25s,transform .25s}
+.panel:hover,.card:hover,article:hover{border-color:var(--rv-acc)!important;transform:translateY(-3px)}
+button,.btn{transition:transform .15s,box-shadow .15s} button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 2px var(--rv-acc),0 10px 24px rgba(34,197,94,.25)}
+input,textarea{background:#0b1118!important;color:#a7f3c9!important;border:1px solid #2b4a5e!important;font-family:ui-monospace,monospace}
+a{color:var(--rv-acc2)}
+
+#rv-progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--rv-acc,#c2410c);z-index:9999;transition:width .1s linear}
+#rv-marquee{overflow:hidden;white-space:nowrap;background:var(--rv-acc,#c2410c);color:#fff;font-weight:700;padding:.55em 0;letter-spacing:.08em}
+#rv-marquee span{display:inline-block;animation:rvMq 26s linear infinite}
+@keyframes rvMq{to{transform:translateX(-50%)}}
+.rv-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv-reveal.rv-in{opacity:1;transform:none}
+.rv-count{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv-reveal{opacity:1;transform:none}}
+</style>
+<script>
+(function(){
+var bar=document.createElement('div');bar.id='rv-progress';document.body.appendChild(bar);
+addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+var mq=document.createElement('div');mq.id='rv-marquee';mq.innerHTML='<span>'+'SEO 18 項檢測 · GEO 11 項檢測 · AI 引用友善度 · 結構化資料 · 30 秒出分 · 逐項修正建議 · '+'SEO 18 項檢測 · GEO 11 項檢測 · AI 引用友善度 · 結構化資料 · 30 秒出分 · 逐項修正建議 · '+'</span>';
+var hd=document.querySelector('header'); if(hd&&hd.parentNode) hd.parentNode.insertBefore(mq,hd.nextSibling); else document.body.prepend(mq);
+var els=document.querySelectorAll('section,.panel,.card,article,h2');
+els.forEach(function(e,i){e.classList.add('rv-reveal');e.style.transitionDelay=(i%4*70)+'ms'});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('rv-in');io.unobserve(en.target)}})},{threshold:.08});
+els.forEach(function(e){io.observe(e)});
+// count-up: pure numbers in leaf elements
+document.querySelectorAll('strong,b,.num,.v,td,span,div').forEach(function(e){
+ if(e.children.length)return; var t=e.textContent.trim(); var m=t.match(/^([\d,]+)(\+|%|項|頁|種|支|站)?$/);
+ if(!m)return; var target=parseInt(m[1].replace(/,/g,'')); if(!target||target>100000)return;
+ e.classList.add('rv-count'); var done=false;
+ var io2=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!done){done=true;var s=performance.now();
+  (function tick(n){var p=Math.min(1,(n-s)/1200);e.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString()+(m[2]||'');if(p<1)requestAnimationFrame(tick)})(s);
+  io2.disconnect()}},{threshold:.4}); io2.observe(e);
+});
+
+})();
+</script>
+</body></html>"
 ].join("\n");
 var SAMPLE_BAD=[
 "<html><head><title>首頁</title></head><body>",

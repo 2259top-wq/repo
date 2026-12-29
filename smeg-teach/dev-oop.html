@@ -1,0 +1,21 @@
+<!doctype html><html lang='zh-Hant'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>OOP 物件導向程式設計｜信保基金資訊人員技能教室</title><meta name='description' content='OOP 物件導向程式設計教學：小學生能懂的比喻、實作步驟、考試重點與自我檢測。'><link rel='stylesheet' href='assets/style.css'></head><body><header><a class='logo' href='index.html'>技能教室</a><a href='dev.html'>程式開發</a><a href='db.html'>資料庫管理</a><a href='net.html'>網路與共同</a></header><div class='hero'><h1>OOP 物件導向程式設計</h1><p>程式開發</p></div><div class='wrap'>
+        <h2>是什麼（小學生版）</h2><p>小學生比喻：想像你要做很多隻機器狗。你不會每隻從零開始組裝，而是先畫一張設計圖，寫好機器狗有名字、電量，會叫、會走路。這張設計圖叫「類別」，照圖做出來的每一隻真實機器狗叫「物件」。物件導向就是先設計圖、再大量生產，讓程式像真實世界一樣有東西、有行為，比較好懂也好維護。</p>
+        <h2>為什麼重要</h2><p>程式變大之後，如果全部寫成一團，改一個地方就壞三個地方。物件導向把資料和行為包在一起，誰負責什麼分清楚，團隊合作、重複使用、之後擴充功能都容易很多。C#、Java 等主流語言都以它為核心，面試與考試也幾乎必問，是從「會寫程式」進步到「會設計程式」的關鍵。</p>
+        <h2>工作日常長什麼樣</h2><p>接到新功能時，先想這件事裡有哪些角色：案件、申請人、審核人員，各自有什麼資料、能做什麼動作。把這些畫成類別，再寫程式讓它們互相合作。改需求時，通常只需改某個類別內部，不用全系統翻找。開會時也會跟同事討論：這個邏輯應該放在哪個物件裡才合理。</p>
+        <h2>入門步驟，照著做</h2><ol><li>先懂類別與物件的差別：類別是設計圖，物件是照圖做出的實體</li><li>學屬性與方法：屬性是物件的資料，方法是物件能做的動作</li><li>學封裝：把內部細節藏起來，只開放安全的入口，例如餘額只能透過存款方法增加</li><li>學繼承：子類別沿用父類別的共通部分，再加上自己的特色</li><li>學多型：同一個指令，不同物件有不同做法，例如不同動物叫聲不同</li><li>學介面：先約定好「必須會做什麼」，實作細節各自由不同類別完成</li><li>用一個小系統練習：例如圖書館借還書，設計書、會員、借閱紀錄三個類別</li></ol>
+        <h2>範例</h2><pre>class GuaranteeCase
+{
+    public string CaseNo { get; set; }      // 案件編號
+    public decimal Amount { get; private set; } // 金額，外界不能直接改
+    public string Status { get; private set; } = &quot;審核中&quot;;
+
+    public void Approve()  // 核准這個動作由案件自己負責
+    {
+        if (Status != &quot;審核中&quot;) throw new Exception(&quot;狀態不對，不能核准&quot;);
+        Status = &quot;已核准&quot;;
+    }
+}
+// 重點：資料與規則包在一起，別人不能亂改狀態，只能呼叫核准方法</pre>
+        <h2>考試重點</h2><ul><li>四大特性：封裝、繼承、多型、抽象，考試常要求舉例說明</li><li>封裝靠 private 藏細節、public 開放介面，保護資料不被亂改</li><li>繼承用 is-a 關係判斷：狗是一種動物可以繼承，汽車有引擎不是繼承</li><li>多型分兩種：方法重載（同名不同參數）與方法覆寫（子類別改父類別方法）</li><li>抽象類別不能直接建立物件，介面只定義規格不含實作（C# 新版可含預設實作）</li><li>組合優於繼承：能用「包含一個物件」解決，就不要硬拉繼承關係</li></ul>
+        <h2>自我檢測</h2><div class='quiz'><p><b>類別與物件的關係，最像下列哪一種？</b></p><div><button onclick="ans(this,false,'類別是設計圖，定義長相與行為；物件是照設計圖實際做出來的實體，可以有很多個。')">書與書名</button></div><br><div><button onclick="ans(this,true,'類別是設計圖，定義長相與行為；物件是照設計圖實際做出來的實體，可以有很多個。')">設計圖與照圖蓋好的房子</button></div><br><div><button onclick="ans(this,false,'類別是設計圖，定義長相與行為；物件是照設計圖實際做出來的實體，可以有很多個。')">水與冰塊</button></div><br><div><button onclick="ans(this,false,'類別是設計圖，定義長相與行為；物件是照設計圖實際做出來的實體，可以有很多個。')">路與車子</button></div><br><p class='res'></p></div><div class='quiz'><p><b>把餘額設為 private，只能透過存款、提款方法修改，這是運用哪個特性？</b></p><div><button onclick="ans(this,false,'封裝把內部資料藏起來，只開放受控的入口，避免外界亂改造成錯誤。')">繼承</button></div><br><div><button onclick="ans(this,false,'封裝把內部資料藏起來，只開放受控的入口，避免外界亂改造成錯誤。')">多型</button></div><br><div><button onclick="ans(this,true,'封裝把內部資料藏起來，只開放受控的入口，避免外界亂改造成錯誤。')">封裝</button></div><br><div><button onclick="ans(this,false,'封裝把內部資料藏起來，只開放受控的入口，避免外界亂改造成錯誤。')">抽象</button></div><br><p class='res'></p></div><div class='quiz'><p><b>同樣呼叫「叫」這個方法，狗汪汪、貓喵喵，這是？</b></p><div><button onclick="ans(this,false,'多型讓不同物件對同一指令做出不同反應，呼叫端不用知道細節。')">封裝</button></div><br><div><button onclick="ans(this,true,'多型讓不同物件對同一指令做出不同反應，呼叫端不用知道細節。')">多型</button></div><br><div><button onclick="ans(this,false,'多型讓不同物件對同一指令做出不同反應，呼叫端不用知道細節。')">迴圈</button></div><br><div><button onclick="ans(this,false,'多型讓不同物件對同一指令做出不同反應，呼叫端不用知道細節。')">遞迴</button></div><br><p class='res'></p></div>
+        <p><a href='dev.html'>← 回程式開發目錄</a></p></div><script src='assets/app.js'></script></body></html>

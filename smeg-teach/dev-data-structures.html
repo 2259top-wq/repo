@@ -1,0 +1,18 @@
+<!doctype html><html lang='zh-Hant'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>資料結構｜信保基金資訊人員技能教室</title><meta name='description' content='資料結構教學：小學生能懂的比喻、實作步驟、考試重點與自我檢測。'><link rel='stylesheet' href='assets/style.css'></head><body><header><a class='logo' href='index.html'>技能教室</a><a href='dev.html'>程式開發</a><a href='db.html'>資料庫管理</a><a href='net.html'>網路與共同</a></header><div class='hero'><h1>資料結構</h1><p>程式開發</p></div><div class='wrap'>
+        <h2>是什麼（小學生版）</h2><p>小學生比喻：你的玩具如果全部丟進一個大箱子，要找特定一隻要翻很久；如果分門別類放進有標籤的抽屜，一下就找到。資料結構就是在電腦裡整理資料的方法：排隊買票的隊伍、疊盤子的堆疊、查字典的索引，每種整理法都有適合的場合。選對方法，程式可以快上千倍；選錯，再快的電腦也會卡住。</p>
+        <h2>為什麼重要</h2><p>同樣查一筆資料，用對結構可能 0.001 秒，用錯要 10 秒，資料量一大差距更驚人。考試與面試愛問資料結構，因為它測的是思考能力：你能不能分析問題、選對工具。日常開發用的清單、字典、集合，背後都是資料結構，懂原理才知道什麼時候該用哪一個，不會亂用。</p>
+        <h2>工作日常長什麼樣</h2><p>寫功能時常要想：這批資料要一直新增、還是要快速查詢？要照順序處理、還是找最大值？例如待處理案件要先進先出，用佇列；查客戶編號要快，用字典。系統變慢時，也常是資料結構選錯，先分析再換方法，往往比加硬體有效。程式碼審查時，同事也會討論這裡用什麼結構最合適。</p>
+        <h2>入門步驟，照著做</h2><ol><li>先學陣列與清單 List：連續排好的格子，用編號快速拿取</li><li>學堆疊 Stack 與佇列 Queue：一個後進先出、一個先進先出</li><li>學字典 Dictionary 與集合 HashSet：用鍵值快速查找、自動去重複</li><li>學連結串列的概念：每個節點指向下一個，插入刪除快但查找慢</li><li>學樹的觀念：像家族族譜或資料夾目錄，二元搜尋樹能快速找資料</li><li>學圖的基本概念：點與線的關係，用在路線、社交關係、相依性</li><li>學時間複雜度 Big O：用 O(1)、O(n)、O(log n) 比較方法快慢</li></ol>
+        <h2>範例</h2><pre>// 用 Dictionary 快速查案件狀態，不用一筆一筆掃
+var cases = new Dictionary&lt;string, string&gt;
+{
+    [&quot;A001&quot;] = &quot;已核准&quot;,
+    [&quot;A002&quot;] = &quot;審核中&quot;,
+    [&quot;A003&quot;] = &quot;已駁回&quot;
+};
+Console.WriteLine(cases[&quot;A002&quot;]); // 直接拿到「審核中」
+// 若用清單逐筆找，資料有一百萬筆最壞要找一百萬次
+// 用字典查，幾乎一次就找到，這就是選對結構的威力</pre>
+        <h2>考試重點</h2><ul><li>Stack 後進先出（LIFO），像疊盤子；Queue 先進先出（FIFO），像排隊</li><li>陣列用索引存取 O(1)，但中間插入要搬移後面全部元素</li><li>雜湊表（Dictionary）平均查找 O(1)，但不保證順序、占記憶體較多</li><li>二元搜尋樹查找 O(log n)，前提是樹要平衡，歪掉會退化成 O(n)</li><li>Big O 只看成長趨勢，忽略常數：O(2n) 仍寫成 O(n)</li><li>排序複雜度：快速排序平均 O(n log n)，泡沫排序 O(n²) 只適合少量資料</li></ul>
+        <h2>自我檢測</h2><div class='quiz'><p><b>印表機依序處理先送來的檔案，最適合用哪種結構？</b></p><div><button onclick="ans(this,false,'先進先出正是佇列的特性，先送印的先印，跟排隊一樣公平。')">堆疊 Stack</button></div><br><div><button onclick="ans(this,true,'先進先出正是佇列的特性，先送印的先印，跟排隊一樣公平。')">佇列 Queue</button></div><br><div><button onclick="ans(this,false,'先進先出正是佇列的特性，先送印的先印，跟排隊一樣公平。')">樹 Tree</button></div><br><div><button onclick="ans(this,false,'先進先出正是佇列的特性，先送印的先印，跟排隊一樣公平。')">圖 Graph</button></div><br><p class='res'></p></div><div class='quiz'><p><b>瀏覽器的「上一頁」功能，概念上最像？</b></p><div><button onclick="ans(this,false,'最後看的頁面最先回去，後進先出就是堆疊。')">佇列</button></div><br><div><button onclick="ans(this,true,'最後看的頁面最先回去，後進先出就是堆疊。')">堆疊</button></div><br><div><button onclick="ans(this,false,'最後看的頁面最先回去，後進先出就是堆疊。')">字典</button></div><br><div><button onclick="ans(this,false,'最後看的頁面最先回去，後進先出就是堆疊。')">集合</button></div><br><p class='res'></p></div><div class='quiz'><p><b>O(log n) 與 O(n) 在資料量很大時，哪個通常比較快？</b></p><div><button onclick="ans(this,false,'log n 成長很慢，例如一百萬筆資料二分搜尋約 20 步，逐筆找最壞要一百萬步。')">O(n)</button></div><br><div><button onclick="ans(this,true,'log n 成長很慢，例如一百萬筆資料二分搜尋約 20 步，逐筆找最壞要一百萬步。')">O(log n)</button></div><br><div><button onclick="ans(this,false,'log n 成長很慢，例如一百萬筆資料二分搜尋約 20 步，逐筆找最壞要一百萬步。')">一樣快</button></div><br><div><button onclick="ans(this,false,'log n 成長很慢，例如一百萬筆資料二分搜尋約 20 步，逐筆找最壞要一百萬步。')">無法比較</button></div><br><p class='res'></p></div>
+        <p><a href='dev.html'>← 回程式開發目錄</a></p></div><script src='assets/app.js'></script></body></html>

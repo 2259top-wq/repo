@@ -1,0 +1,19 @@
+<!doctype html><html lang='zh-Hant'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>SQL 資料庫查詢｜信保基金資訊人員技能教室</title><meta name='description' content='SQL 資料庫查詢教學：小學生能懂的比喻、實作步驟、考試重點與自我檢測。'><link rel='stylesheet' href='assets/style.css'></head><body><header><a class='logo' href='index.html'>技能教室</a><a href='dev.html'>程式開發</a><a href='db.html'>資料庫管理</a><a href='net.html'>網路與共同</a></header><div class='hero'><h1>SQL 資料庫查詢</h1><p>程式開發</p></div><div class='wrap'>
+        <h2>是什麼（小學生版）</h2><p>小學生比喻：資料庫像一間超大圖書館，裡面有很多櫃子（資料表），每個櫃子放同一種資料，例如客戶櫃、訂單櫃。SQL 就是你跟圖書館員說話的語言，你說「幫我找住在台北、今年有借書的人」，館員就把符合的資料拿給你。你不用自己翻遍所有櫃子，只要把條件說清楚。</p>
+        <h2>為什麼重要</h2><p>幾乎所有系統都要存資料：客戶、案件、金額、紀錄。SQL 是跟資料庫溝通的標準語言，不管用哪種程式語言，最後大多要靠 SQL 查資料、做報表、找錯誤。會 SQL 的人能自己回答「這個月核准多少件」這類問題，不用每次等別人幫忙，是開發與資料分析的共同基本功。</p>
+        <h2>工作日常長什麼樣</h2><p>早上接到需求：主管要一份上個月各分行案件統計。你先確認要哪幾欄、條件是什麼，寫 SQL 查出來核對筆數與總金額，發現有重複資料就追原因。下午幫同事看一支跑很慢的查詢，補上索引或改寫法。偶爾也要新增欄位、備份前確認，或查某筆資料為什麼跟畫面顯示不一樣。</p>
+        <h2>入門步驟，照著做</h2><ol><li>先懂資料表、欄位、列、主鍵的概念，想像成 Excel 表格但更嚴格</li><li>學 SELECT、FROM、WHERE，先能查出想要的資料並用條件篩選</li><li>學 ORDER BY 排序、TOP/LIMIT 取前幾筆、DISTINCT 去除重複</li><li>學 GROUP BY 與 COUNT、SUM、AVG，做分組統計報表</li><li>學 JOIN 把兩張表接起來，例如訂單接客戶名稱，理解 INNER 與 LEFT 的差別</li><li>學 INSERT、UPDATE、DELETE，並養成先 SELECT 確認再修改的習慣</li><li>學索引與查詢效能，看懂為什麼加索引後查詢變快</li></ol>
+        <h2>範例</h2><pre>-- 查 2026 年各分行的核准案件數與總金額
+SELECT branch AS 分行,
+       COUNT(*) AS 核准件數,
+       SUM(amount) AS 總金額
+FROM guarantee_cases
+WHERE status = &#x27;核准&#x27;
+  AND approve_date &gt;= &#x27;2026-01-01&#x27;
+  AND approve_date &lt; &#x27;2027-01-01&#x27;
+GROUP BY branch
+ORDER BY 總金額 DESC;
+-- 重點：先用 WHERE 篩選，再 GROUP BY 分組統計，最後排序</pre>
+        <h2>考試重點</h2><ul><li>WHERE 在分組前篩選列，HAVING 在分組後篩選群組，兩者不能混用</li><li>INNER JOIN 只留兩邊都有的，LEFT JOIN 保留左表全部、右邊沒有就補 NULL</li><li>NULL 代表不知道或沒有值，判斷要用 IS NULL，不能寫 = NULL</li><li>COUNT(*) 算全部列，COUNT(欄位) 不算該欄為 NULL 的列</li><li>主鍵唯一且不可為 NULL；外鍵用來連結另一張表，維持資料一致</li><li>UPDATE 與 DELETE 沒寫 WHERE 會影響全部資料，是最常見的大事故</li></ul>
+        <h2>自我檢測</h2><div class='quiz'><p><b>想統計每個分行的案件數，應該用哪個關鍵字分組？</b></p><div><button onclick="ans(this,false,'GROUP BY 把相同分行的列歸成一組，再用 COUNT 計算每組筆數。')">ORDER BY</button></div><br><div><button onclick="ans(this,true,'GROUP BY 把相同分行的列歸成一組，再用 COUNT 計算每組筆數。')">GROUP BY</button></div><br><div><button onclick="ans(this,false,'GROUP BY 把相同分行的列歸成一組，再用 COUNT 計算每組筆數。')">WHERE</button></div><br><div><button onclick="ans(this,false,'GROUP BY 把相同分行的列歸成一組，再用 COUNT 計算每組筆數。')">JOIN</button></div><br><p class='res'></p></div><div class='quiz'><p><b>判斷欄位是不是沒有值，正確寫法是？</b></p><div><button onclick="ans(this,false,'NULL 不是一個值，不能用等號比較，必須用 IS NULL 或 IS NOT NULL。')">= NULL</button></div><br><div><button onclick="ans(this,false,'NULL 不是一個值，不能用等號比較，必須用 IS NULL 或 IS NOT NULL。')">== NULL</button></div><br><div><button onclick="ans(this,true,'NULL 不是一個值，不能用等號比較，必須用 IS NULL 或 IS NOT NULL。')">IS NULL</button></div><br><div><button onclick="ans(this,false,'NULL 不是一個值，不能用等號比較，必須用 IS NULL 或 IS NOT NULL。')">LIKE NULL</button></div><br><p class='res'></p></div><div class='quiz'><p><b>LEFT JOIN 的結果特色是什麼？</b></p><div><button onclick="ans(this,false,'LEFT JOIN 以左表為主，左邊每一列都保留，右邊找不到對應就顯示 NULL。')">只留兩邊都有的資料</button></div><br><div><button onclick="ans(this,true,'LEFT JOIN 以左表為主，左邊每一列都保留，右邊找不到對應就顯示 NULL。')">保留左表全部列，右表沒有的補 NULL</button></div><br><div><button onclick="ans(this,false,'LEFT JOIN 以左表為主，左邊每一列都保留，右邊找不到對應就顯示 NULL。')">把兩表上下疊起來</button></div><br><div><button onclick="ans(this,false,'LEFT JOIN 以左表為主，左邊每一列都保留，右邊找不到對應就顯示 NULL。')">自動刪除重複列</button></div><br><p class='res'></p></div>
+        <p><a href='dev.html'>← 回程式開發目錄</a></p></div><script src='assets/app.js'></script></body></html>

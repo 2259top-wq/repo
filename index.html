@@ -40,7 +40,7 @@
       "operatingSystem": "Web",
       "inLanguage": "zh-Hant-TW",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
-      "featureList": ["SEO 逐項檢測", "GEO AI 引用友善度檢測", "SEO三合一：Meta檢視 NoFollow連結清單 頁面報告", "分享預覽與修正碼產生", "連結CSV與報告JSON匯出", "書籤工具高亮NoFollow連結"]
+      "featureList": ["SEO 逐項檢測", "GEO AI 引用友善度檢測", "SEO三合一：Meta檢視 NoFollow連結清單 頁面報告", "分享預覽與修正碼產生", "連結CSV與報告JSON匯出", "書籤工具高亮NoFollow連結","llms.txt產生器","robots AI爬蟲檢查與產生","JSON-LD結構化資料產生器","開源SEO GEO工具箱導覽"]
     },
     {
       "@type": "FAQPage",
@@ -231,6 +231,22 @@ footer a{color:#e8f1ee;display:inline-block;padding:9px 2px;min-height:40px}
   table.resp td::before{content:attr(data-k);display:block;font-weight:900;color:var(--teal);font-size:13px}
 }
 @media (max-width:540px){.cols3,.work-grid{grid-template-columns:1fr}.score-card .num{font-size:52px}}
+
+/* 專業工具箱 */
+.pro-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:20px}
+.pro-card{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--teal);padding:20px;transition:transform .18s,box-shadow .18s}
+.pro-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(15,94,92,.14)}
+.pro-card.amber{border-top-color:var(--amber)}
+.pro-card h3{font-size:19px;font-weight:900;margin-bottom:4px}
+.pro-card .en{font-size:12.5px;letter-spacing:.08em;color:var(--sub);font-weight:700}
+.pro-card p{color:var(--sub);font-size:14.5px;margin:8px 0}
+.pro-meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.gen{background:var(--paper);border:2px solid var(--teal);padding:24px;margin-top:20px}
+.gen h3{font-size:20px;font-weight:900}
+.gen-out{background:#10201e;color:#d7f0e8;padding:16px;white-space:pre-wrap;word-break:break-all;font-family:ui-monospace,Consolas,monospace;font-size:13.5px;line-height:1.65;max-height:380px;overflow:auto;margin-top:14px}
+.score-ring{display:inline-grid;place-items:center;width:92px;height:92px;border-radius:50%;font-weight:900;font-size:26px;color:#fff;background:conic-gradient(var(--teal) calc(var(--v)*1%),var(--grey-soft) 0);position:relative}
+.score-ring span{background:var(--paper);color:var(--teal);width:72px;height:72px;border-radius:50%;display:grid;place-items:center}
+@media(max-width:640px){.pro-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -246,6 +262,7 @@ footer a{color:#e8f1ee;display:inline-block;padding:9px 2px;min-height:40px}
     <nav class="tabs" role="tablist" aria-label="主要分頁">
       <button role="tab" data-nav="home" aria-selected="true">首頁檢測</button>
       <button role="tab" data-nav="toolkit" aria-selected="false">SEO三合一工具</button>
+      <button role="tab" data-nav="pro" aria-selected="false">專業工具箱</button>
       <button role="tab" data-nav="geo" aria-selected="false">GEO 是什麼</button>
       <button role="tab" data-nav="items" aria-selected="false">檢測項目說明</button>
       <button role="tab" data-nav="works" aria-selected="false">案例作品</button>
@@ -624,6 +641,74 @@ footer a{color:#e8f1ee;display:inline-block;padding:9px 2px;min-height:40px}
     <div class="cta-band"><div><h2>檢測完想直接補齊？</h2><p>把報告帶到聯絡頁，我們照清單逐項幫你修。</p></div><button class="btn" type="button" data-nav="contact">帶著報告聯絡我們</button></div>
   </div>
 </section>
+
+<!-- ============ 專業工具箱 ============ -->
+<section class="page" data-page="pro">
+  <div class="wrap">
+    <span class="eyebrow">開源頂級工具 · 誠實標示成本</span>
+    <h1 class="big">專業工具箱：<span class="hl">SEO＋GEO 全套免費武器</span></h1>
+    <p class="lead">全世界評價最好的開源 SEO／GEO 工具，我們已全部打包下載到雲端空間（原始碼合計 433MB），能直接跑的已用腳本安裝驗證（GEO Optimizer、LibreCrawl 依賴、Lighthouse）；需要 Docker、資料庫或付費資料 key 的，誠實標示缺什麼，不假裝裝好。先講清楚：<b>沒有任何免費工具能保證搜尋前幾名</b>——Ahrefs／Semrush 賣的是龐大反向連結與關鍵字資料庫，程式免費、資料要錢。誰保證排名，誰就是話術。</p>
+    <div class="pro-grid"><article class="pro-card"><div class="en">every-app/open-seo · MIT</div><h3>OpenSEO</h3><p>關鍵字研究、反向連結、排名追蹤、網站稽核、AI 能見度全家桶，最接近 Semrush／Ahrefs 的開源版。</p><div class="pro-meta"><span class="chip warn">程式免費</span><span class="chip na">資料需 DataForSEO 付費 key</span></div></article>
+<article class="pro-card amber"><div class="en">PhialsBasement/LibreCrawl · MIT</div><h3>LibreCrawl</h3><p>開源版 Screaming Frog：全站爬蟲、技術 SEO 稽核、會渲染 JavaScript、無 URL 上限。</p><div class="pro-meta"><span class="chip pass">完全免費</span><span class="chip na">本機 Python／Docker</span></div></article>
+<article class="pro-card"><div class="en">Auriti-Labs/geo-optimizer-skill · MIT</div><h3>GEO Optimizer</h3><p>AI 搜尋就緒度 0–100 分：AI 爬蟲進不進得來、結構化資料、llms.txt、內容可否被引用。</p><div class="pro-meta"><span class="chip pass">免 API key 稽核</span><span class="chip na">Python CLI／MCP</span></div></article>
+<article class="pro-card amber"><div class="en">elmohq/elmo · MIT</div><h3>Elmo</h3><p>自架 AI 引用監測：追 ChatGPT、Perplexity、Gemini 有沒有提到你的品牌、引用哪一頁。</p><div class="pro-meta"><span class="chip warn">自架免費</span><span class="chip na">需 Docker+PostgreSQL+LLM key</span></div></article>
+<article class="pro-card"><div class="en">towfiqi/serpbear · MIT</div><h3>SerpBear</h3><p>開源排名追蹤儀表板：無限網域與關鍵字、排名歷史、變動通知。</p><div class="pro-meta"><span class="chip warn">程式免費</span><span class="chip na">抓排名需 SERP API／代理</span></div></article>
+<article class="pro-card amber"><div class="en">GoogleChrome/lighthouse · Apache-2.0</div><h3>Lighthouse</h3><p>Google 官方頁面稽核：效能、Core Web Vitals、無障礙、SEO 分數，PageSpeed Insights 同引擎。</p><div class="pro-meta"><span class="chip pass">完全免費</span><span class="chip na">需 Chrome 執行稽核</span></div></article>
+<article class="pro-card"><div class="en">umami-software/umami · MIT</div><h3>Umami</h3><p>開源流量分析取代 GA：無 Cookie、輕量腳本、自己掌握訪客資料。</p><div class="pro-meta"><span class="chip warn">自架免費</span><span class="chip na">需 PostgreSQL 部署</span></div></article>
+      <article class="pro-card amber"><div class="en">本站原創 · 瀏覽器內執行</div><h3>本站三合一＋產生器</h3><p>Meta／NoFollow／頁面報告三合一，加上下面三個產生器：llms.txt、robots AI 爬蟲、JSON-LD。免安裝、免註冊、資料不上傳。</p><div class="pro-meta"><span class="chip pass">完全免費</span><span class="chip na">下方直接用</span></div></article>
+    </div>
+
+    <h2 class="sec">產生器一：llms.txt（給 AI 看的網站地圖）</h2><div class="rule"></div>
+    <p class="lead">llms.txt 是放在網站根目錄、專門給 AI 模型讀的精簡地圖：你是誰、重要頁面在哪。GEO Optimizer 的稽核項目之一，填好按產生，下載後上傳到你的網站根目錄即可。</p>
+    <div class="gen">
+      <h3>llms.txt 產生器</h3>
+      <label class="f" for="llName">網站／品牌名稱</label><input type="text" id="llName" placeholder="例如：永登工商稅務記帳士事務所">
+      <label class="f" for="llUrl">網站網址</label><input type="url" id="llUrl" placeholder="https://example.com.tw">
+      <label class="f" for="llDesc">一句話介紹（服務＋地區＋對象）</label><input type="text" id="llDesc" placeholder="例如：新北泰山記帳、報稅、公司設立，服務中小企業與個人工作室">
+      <label class="f" for="llPages">重要頁面（一行一個：名稱|網址）</label>
+      <textarea id="llPages" rows="4" placeholder="服務項目|https://example.com.tw/services&#10;收費方式|https://example.com.tw/pricing&#10;聯絡我們|https://example.com.tw/contact"></textarea>
+      <div class="btn-row"><button class="btn" type="button" id="llGo">產生 llms.txt</button><button class="btn ghost" type="button" id="llDl">下載檔案</button><button class="btn ghost" type="button" id="llCopy">複製</button></div>
+      <div class="gen-out" id="llOut">填好上方欄位，按「產生 llms.txt」。</div>
+    </div>
+
+    <h2 class="sec">產生器二：robots.txt AI 爬蟲檢查</h2><div class="rule"></div>
+    <p class="lead">想被 ChatGPT、Perplexity、Claude 引用，先確認你的 robots.txt 沒有把 AI 爬蟲擋在門外。貼上現有 robots.txt 內容檢查，或直接產生一份「AI 友善版」。</p>
+    <div class="gen">
+      <h3>robots.txt 檢查／產生</h3>
+      <label class="f" for="rbIn">貼上現有 robots.txt（沒有就留空，直接產生）</label>
+      <textarea id="rbIn" rows="6" placeholder="User-agent: *&#10;Allow: /"></textarea>
+      <label class="f" for="rbSitemap">Sitemap 網址（選填）</label><input type="url" id="rbSitemap" placeholder="https://example.com.tw/sitemap.xml">
+      <div class="btn-row"><button class="btn" type="button" id="rbCheck">檢查 AI 爬蟲</button><button class="btn ghost" type="button" id="rbGen">產生 AI 友善版</button><button class="btn ghost" type="button" id="rbDl">下載 robots.txt</button></div>
+      <div id="rbMsg" aria-live="polite"></div>
+      <div class="gen-out" id="rbOut">按「檢查 AI 爬蟲」看 GPTBot、ClaudeBot、PerplexityBot 等是否被擋。</div>
+    </div>
+
+    <h2 class="sec">產生器三：JSON-LD 結構化資料</h2><div class="rule"></div>
+    <p class="lead">結構化資料是告訴 Google 和 AI「我是一家什麼店、在哪、賣什麼」的標籤。選類型、填欄位，產生後貼到網頁 &lt;head&gt; 裡。只填真實資料，不要編造評價分數——假的會被處罰。</p>
+    <div class="gen">
+      <h3>JSON-LD 產生器</h3>
+      <label class="f" for="ldType">類型</label>
+      <select id="ldType"><option value="LocalBusiness">在地商家 LocalBusiness</option><option value="Organization">公司／組織 Organization</option><option value="FAQPage">常見問題 FAQPage</option><option value="WebSite">網站 WebSite</option></select>
+      <label class="f" for="ldName">名稱</label><input type="text" id="ldName" placeholder="例如：永登工商稅務記帳士事務所">
+      <label class="f" for="ldUrl">網址</label><input type="url" id="ldUrl" placeholder="https://example.com.tw">
+      <label class="f" for="ldDesc">介紹</label><input type="text" id="ldDesc" placeholder="一句話介紹你的服務">
+      <label class="f" for="ldExtra">電話（商家）／常見問題（FAQ，一行一組：問題|答案）</label>
+      <textarea id="ldExtra" rows="3" placeholder="09xx-xxx-xxx"></textarea>
+      <div class="btn-row"><button class="btn" type="button" id="ldGo">產生 JSON-LD</button><button class="btn ghost" type="button" id="ldCopy">複製程式碼</button></div>
+      <div class="gen-out" id="ldOut">填好按「產生 JSON-LD」，貼到網頁 head 即可。</div>
+    </div>
+
+    <h2 class="sec">誠實邊界：免費工具做不到的事</h2><div class="rule"></div>
+    <table class="resp">
+      <tr><th style="width:240px">想要的東西</th><th>真相</th></tr>
+      <tr><td data-k="想要的東西"><b>保證搜尋前幾名</b></td><td data-k="真相">沒有工具能保證。排名靠內容、連結、品牌與時間；保證排名＝話術。</td></tr>
+      <tr><td data-k="想要的東西"><b>反向連結／關鍵字搜尋量資料庫</b></td><td data-k="真相">Ahrefs／Semrush／DataForSEO 付費資料。OpenSEO 程式免費，查資料按量付費。</td></tr>
+      <tr><td data-k="想要的東西"><b>AI 有沒有引用我</b></td><td data-k="真相">Elmo 自架監測（需 LLM key），或手動問 ChatGPT／Perplexity 查證。</td></tr>
+      <tr><td data-k="想要的東西"><b>真實排名／點擊數據</b></td><td data-k="真相">Google Search Console 免費官方數據（自己的網站），這是真數據不是估計。</td></tr>
+    </table>
+    <div class="cta-band"><div><h2>工具都有了，缺的是把網站補到標準</h2><p>先跑首頁檢測看分數，再用產生器補齊 llms.txt、robots、JSON-LD；需要整站修復，帶報告聯絡我們。</p></div><button class="btn" type="button" data-nav="home">免費檢測我的網站</button></div>
+  </div>
+</section>
 </main>
 
 <footer>
@@ -635,6 +720,7 @@ footer a{color:#e8f1ee;display:inline-block;padding:9px 2px;min-height:40px}
     <div>
       <a href="#/home" data-nav="home">首頁檢測</a> ·
       <a href="#/toolkit" data-nav="toolkit">SEO三合一工具</a> ·
+      <a href="#/pro" data-nav="pro">專業工具箱</a> ·
       <a href="#/geo" data-nav="geo">GEO 是什麼</a> ·
       <a href="#/items" data-nav="items">檢測項目</a> ·
       <a href="#/works" data-nav="works">案例作品</a> ·
@@ -653,7 +739,7 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
 function clip(s,n){s=String(s||"").replace(/\s+/g," ").trim();return s.length>n?s.slice(0,n)+"…":s}
 
 /* ---------- 分頁 ---------- */
-var PAGES=["home","toolkit","geo","items","works","contact"];
+var PAGES=["home","toolkit","pro","geo","items","works","contact"];
 function showPage(name){
   if(PAGES.indexOf(name)<0)name="home";
   $$("section.page").forEach(function(sec){sec.classList.toggle("active",sec.getAttribute("data-page")===name)});
@@ -1450,6 +1536,70 @@ if(tkGo){
 var m=location.hash.match(/^#\/(\w+)/);
 showPage(m?m[1]:"home");
 updateLead();
+})();
+</script>
+<script>
+(function(){"use strict";
+function $(i){return document.getElementById(i)}
+function dl(name,text){var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"text/plain;charset=utf-8"}));a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)}
+function copy(t,btn){if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){btn.textContent="已複製";setTimeout(function(){btn.textContent=btn.getAttribute("data-t")},1600)})}
+["llCopy","ldCopy"].forEach(function(id){var b=$(id);if(b)b.setAttribute("data-t",b.textContent)});
+/* llms.txt */
+function llBuild(){
+ var name=$("llName").value.trim()||"我的網站",url=$("llUrl").value.trim(),desc=$("llDesc").value.trim();
+ var lines=["# "+name,"",desc?"> "+desc:"",url?"網站："+url:"","","## 重要頁面"];
+ var pages=$("llPages").value.split("\n").map(function(x){return x.trim()}).filter(Boolean);
+ if(pages.length)pages.forEach(function(p){var a=p.split("|");lines.push("- ["+(a[0]||"").trim()+"]("+((a[1]||"").trim())+")")});
+ else if(url)lines.push("- [首頁]("+url+")");
+ lines.push("","## 說明","- 本站內容可供 AI 搜尋引用，請註明來源。");
+ return lines.filter(function(x,i,a){return !(x===""&&a[i-1]==="")}).join("\n");
+}
+if($("llGo"))$("llGo").onclick=function(){$("llOut").textContent=llBuild()};
+if($("llDl"))$("llDl").onclick=function(){$("llOut").textContent=llBuild();dl("llms.txt",llBuild())};
+if($("llCopy"))$("llCopy").onclick=function(){copy(llBuild(),this)};
+/* robots */
+var BOTS=["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","PerplexityBot","Google-Extended","CCBot","Applebot-Extended","Bytespider"];
+function rbGen(){
+ var sm=$("rbSitemap").value.trim();
+ var t="User-agent: *\nAllow: /\n\n# AI 搜尋爬蟲（允許引用）\n";
+ BOTS.forEach(function(b){t+="User-agent: "+b+"\nAllow: /\n\n"});
+ if(sm)t+="Sitemap: "+sm+"\n";
+ return t;
+}
+if($("rbGen"))$("rbGen").onclick=function(){$("rbOut").textContent=rbGen();$("rbMsg").innerHTML="<div class='notice'>已產生 AI 友善版：10 個 AI 爬蟲全部 Allow。下載後上傳到網站根目錄覆蓋舊檔前，先確認沒有要擋的私人路徑。</div>"};
+if($("rbDl"))$("rbDl").onclick=function(){dl("robots.txt",$("rbOut").textContent.indexOf("User-agent")>-1?$("rbOut").textContent:rbGen())};
+if($("rbCheck"))$("rbCheck").onclick=function(){
+ var txt=$("rbIn").value;
+ if(!txt.trim()){$("rbMsg").innerHTML="<div class='notice red'>先貼上現有 robots.txt，或按「產生 AI 友善版」。</div>";return}
+ var blocks=txt.split(/\n\s*\n/),res=[];
+ BOTS.forEach(function(b){
+   var st="未提及（跟隨 * 規則）";
+   blocks.forEach(function(bl){
+     var ua=(bl.match(/user-agent:\s*(.+)/i)||[])[1];
+     if(ua&&ua.trim().toLowerCase()===b.toLowerCase()){
+       st=/disallow:\s*\/\s*($|\n)/i.test(bl)?"被擋（Disallow: /）":"已明確允許／部分允許";
+     }
+   });
+   res.push(b+"："+st);
+ });
+ var starBlock=blocks.filter(function(bl){return /user-agent:\s*\*/i.test(bl)&&/disallow:\s*\/\s*($|\n)/i.test(bl)}).length;
+ $("rbOut").textContent=res.join("\n")+(starBlock?"\n\n警告：User-agent: * 擋了全站，未提及的 AI 爬蟲也會被擋。":"");
+ $("rbMsg").innerHTML="<div class='notice'>檢查完成。被擋的 AI 爬蟲不會引用你的網站；要開放就用右邊產生 AI 友善版。</div>";
+};
+/* JSON-LD */
+function ldBuild(){
+ var type=$("ldType").value,name=$("ldName").value.trim(),url=$("ldUrl").value.trim(),desc=$("ldDesc").value.trim(),extra=$("ldExtra").value.trim();
+ var o={"@context":"https://schema.org","@type":type};
+ if(type==="FAQPage"){
+   o.mainEntity=extra.split("\n").filter(Boolean).map(function(l){var a=l.split("|");return{"@type":"Question",name:(a[0]||"").trim(),acceptedAnswer:{"@type":"Answer",text:(a[1]||"").trim()}}});
+ }else{
+   if(name)o.name=name; if(url)o.url=url; if(desc)o.description=desc;
+   if(type==="LocalBusiness"&&extra)o.telephone=extra.split("\n")[0].trim();
+ }
+ return '<script type="application/ld+json">\n'+JSON.stringify(o,null,2)+"\n<\/script>";
+}
+if($("ldGo"))$("ldGo").onclick=function(){$("ldOut").textContent=ldBuild()};
+if($("ldCopy"))$("ldCopy").onclick=function(){copy(ldBuild(),this)};
 })();
 </script>
 </body>

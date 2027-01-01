@@ -40,7 +40,7 @@
       "operatingSystem": "Web",
       "inLanguage": "zh-Hant-TW",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
-      "featureList": ["SEO 逐項檢測", "GEO AI 引用友善度檢測", "JSON-LD 結構化資料檢查", "貼上 HTML 原始碼檢測", "檢測報告複製與下載"]
+      "featureList": ["SEO 逐項檢測", "GEO AI 引用友善度檢測", "SEO三合一：Meta檢視 NoFollow連結清單 頁面報告", "分享預覽與修正碼產生", "連結CSV與報告JSON匯出", "書籤工具高亮NoFollow連結"]
     },
     {
       "@type": "FAQPage",
@@ -245,6 +245,7 @@ footer a{color:#e8f1ee;display:inline-block;padding:9px 2px;min-height:40px}
     </a>
     <nav class="tabs" role="tablist" aria-label="主要分頁">
       <button role="tab" data-nav="home" aria-selected="true">首頁檢測</button>
+      <button role="tab" data-nav="toolkit" aria-selected="false">SEO三合一工具</button>
       <button role="tab" data-nav="geo" aria-selected="false">GEO 是什麼</button>
       <button role="tab" data-nav="items" aria-selected="false">檢測項目說明</button>
       <button role="tab" data-nav="works" aria-selected="false">案例作品</button>
@@ -574,6 +575,55 @@ footer a{color:#e8f1ee;display:inline-block;padding:9px 2px;min-height:40px}
     </div>
   </div>
 </section>
+<!-- ============ SEO 三合一工具 ============ -->
+<section class="page" data-page="toolkit">
+  <div class="wrap">
+    <span class="eyebrow amber">原創工具 · 三合一再超越</span>
+    <h1 class="big">SEO 三合一檢測：<span class="hl">Meta＋NoFollow＋頁面報告</span></h1>
+    <p class="lead">Welly 影片介紹的三個 Chrome 擴充工具，我們用原創程式做成一個網頁工具：<b>SEO Meta in One Click</b> 的一鍵看 Meta 與 H1–H6、<b>NoFollow</b> 的連結屬性標記、<b>Ahrefs SEO Toolbar</b> 的頁面健檢報告，全部合一。再超越加：Google／LINE／Facebook 分享預覽、關鍵字密度、圖片稽核、JSON-LD 驗證、修正碼產生器、CSV／JSON 匯出、書籤工具（在任何網頁一鍵高亮 NoFollow 連結）。不用裝擴充，貼上原始碼或輸入網址就能用，資料只在你的瀏覽器解析。</p>
+    <div class="summary-strip"><span class="s">① Meta 一鍵檢視</span><span class="s">② NoFollow 連結清單</span><span class="s">③ 頁面健檢報告</span><span class="s">＋分享預覽</span><span class="s">＋修正碼產生</span><span class="s">＋匯出 CSV/JSON</span></div>
+
+    <div class="detector" style="margin-top:26px">
+      <h2>開始三合一檢測</h2>
+      <p class="hint" style="margin:0">誠實說明：網址模式受瀏覽器 CORS 限制，多數網站抓不到原始碼（這是瀏覽器安全政策，不是網站壞掉）；抓不到就改貼原始碼，結果一樣完整。反向連結數量、關鍵字搜尋量這類需要外部資料庫的數據，本工具不編造——那是 Ahrefs 付費資料庫的範疇。</p>
+      <label class="f" for="tkUrl">網站網址（選填，用來判斷內外連結）</label>
+      <input type="url" id="tkUrl" placeholder="https://example.com.tw/page" autocomplete="url" inputmode="url">
+      <label class="f" for="tkKw">目標關鍵字（選填，算密度與出現位置）</label>
+      <input type="text" id="tkKw" placeholder="例如：三峽記帳士">
+      <label class="f" for="tkHtml">貼上網頁 HTML 原始碼</label>
+      <textarea id="tkHtml" rows="8" placeholder="在目標網頁按 Ctrl+U（Mac：⌥⌘U）檢視原始碼，全選複製後貼到這裡"></textarea>
+      <div class="btn-row">
+        <button class="btn" type="button" id="tkGo">三合一檢測</button>
+        <button class="btn ghost" type="button" id="tkFetch">用網址抓取檢測</button>
+        <button class="btn ghost" type="button" id="tkSelf">檢測本站</button>
+        <button class="btn ghost" type="button" id="tkSample">載入示範原始碼</button>
+      </div>
+      <div id="tkMsg" aria-live="polite"></div>
+    </div>
+
+    <div id="tkResult" aria-live="polite"></div>
+
+    <h2 class="sec">書籤工具：在任何網頁一鍵標記 NoFollow</h2>
+    <div class="rule"></div>
+    <p class="lead">把下面按鈕拖到瀏覽器書籤列，之後在任何網頁點一下：所有 nofollow／sponsored／ugc 連結會被紅框標出，右上角跳出統計面板（連結總數、內外連結、H1、Title、Meta 描述）。這就是 NoFollow 擴充＋Meta 檢視的合體，不用安裝任何東西。</p>
+    <div class="btn-row"><a class="btn amber" id="tkBookmarklet" href="#">拖我到書籤列：SEO三合一標記</a></div>
+    <p class="hint">手機瀏覽器多半不能拖書籤，改用上方貼上原始碼模式，一樣完整。</p>
+
+    <h2 class="sec">和三個擴充工具比，差在哪</h2>
+    <div class="rule"></div>
+    <table class="resp">
+      <tr><th style="width:220px">功能</th><th>三個擴充工具</th><th>本站三合一（原創）</th></tr>
+      <tr><td data-k="功能"><b>Meta／H1–H6 檢視</b></td><td data-k="三個擴充工具">SEO Meta in One Click</td><td data-k="本站三合一">有，再加字數與像素寬度估算、OG／Twitter 齊全度</td></tr>
+      <tr><td data-k="功能"><b>NoFollow 標記</b></td><td data-k="三個擴充工具">NoFollow 擴充（頁面紅框）</td><td data-k="本站三合一">有：清單分類＋書籤工具頁面紅框，再加 sponsored／ugc、空錨文字、_blank 安全檢查</td></tr>
+      <tr><td data-k="功能"><b>頁面健檢報告</b></td><td data-k="三個擴充工具">Ahrefs Toolbar（需帳號看完整）</td><td data-k="本站三合一">有：免帳號，再加 GEO／AI 爬蟲檢查、JSON-LD 驗證</td></tr>
+      <tr><td data-k="功能"><b>分享預覽</b></td><td data-k="三個擴充工具">無</td><td data-k="本站三合一">Google 搜尋結果、LINE／Facebook 卡片即時預覽</td></tr>
+      <tr><td data-k="功能"><b>修正碼產生</b></td><td data-k="三個擴充工具">無</td><td data-k="本站三合一">自動產生缺漏的 Meta／OG／JSON-LD 程式碼，複製貼上就能補</td></tr>
+      <tr><td data-k="功能"><b>匯出</b></td><td data-k="三個擴充工具">無</td><td data-k="本站三合一">連結清單 CSV、完整報告 JSON／文字檔</td></tr>
+      <tr><td data-k="功能"><b>反向連結／搜尋量</b></td><td data-k="三個擴充工具">Ahrefs 付費資料庫</td><td data-k="本站三合一">誠實不做：需要付費資料庫，不編造數字</td></tr>
+    </table>
+    <div class="cta-band"><div><h2>檢測完想直接補齊？</h2><p>把報告帶到聯絡頁，我們照清單逐項幫你修。</p></div><button class="btn" type="button" data-nav="contact">帶著報告聯絡我們</button></div>
+  </div>
+</section>
 </main>
 
 <footer>
@@ -584,6 +634,7 @@ footer a{color:#e8f1ee;display:inline-block;padding:9px 2px;min-height:40px}
     </div>
     <div>
       <a href="#/home" data-nav="home">首頁檢測</a> ·
+      <a href="#/toolkit" data-nav="toolkit">SEO三合一工具</a> ·
       <a href="#/geo" data-nav="geo">GEO 是什麼</a> ·
       <a href="#/items" data-nav="items">檢測項目</a> ·
       <a href="#/works" data-nav="works">案例作品</a> ·
@@ -602,7 +653,7 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
 function clip(s,n){s=String(s||"").replace(/\s+/g," ").trim();return s.length>n?s.slice(0,n)+"…":s}
 
 /* ---------- 分頁 ---------- */
-var PAGES=["home","geo","items","works","contact"];
+var PAGES=["home","toolkit","geo","items","works","contact"];
 function showPage(name){
   if(PAGES.indexOf(name)<0)name="home";
   $$("section.page").forEach(function(sec){sec.classList.toggle("active",sec.getAttribute("data-page")===name)});
@@ -1150,50 +1201,7 @@ var SAMPLE_GOOD=[
 "<p>地址：台北市中山區南京東路二段100號。電話：0912-345-678。Email：service@example.com.tw。營業時間：週一到週六 08:00–20:00。</p>",
 "<p><img src='work.jpg' alt='師傅檢修水管漏水'></p>",
 "<time datetime='2026-12-20'>最後更新：2026 年 12 月 20 日</time>",
-"</main><footer><p>大同水電行 © 2026</p></footer><style>/* revamp:數據儀表風 */
-:root{--rv-bg:#0b1118;--rv-panel:#121c26;--rv-ink:#e6eef5;--rv-acc:#22c55e;--rv-acc2:#38bdf8}
-body{background:var(--rv-bg)!important;color:var(--rv-ink)!important;font-variant-numeric:tabular-nums}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;background:repeating-linear-gradient(0deg,rgba(56,189,248,.025) 0 1px,transparent 1px 4px)}
-header,nav{background:rgba(11,17,24,.94)!important;border-bottom:1px solid #1e3a4c!important}
-h1,h2{color:#fff!important} h2:before{content:"▸ ";color:var(--rv-acc)}
-.panel,.card,article,section{background:var(--rv-panel)!important;color:var(--rv-ink)!important;border:1px solid #1e3a4c!important;border-radius:6px!important;transition:border-color .25s,transform .25s}
-.panel:hover,.card:hover,article:hover{border-color:var(--rv-acc)!important;transform:translateY(-3px)}
-button,.btn{transition:transform .15s,box-shadow .15s} button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 2px var(--rv-acc),0 10px 24px rgba(34,197,94,.25)}
-input,textarea{background:#0b1118!important;color:#a7f3c9!important;border:1px solid #2b4a5e!important;font-family:ui-monospace,monospace}
-a{color:var(--rv-acc2)}
-
-#rv-progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--rv-acc,#c2410c);z-index:9999;transition:width .1s linear}
-#rv-marquee{overflow:hidden;white-space:nowrap;background:var(--rv-acc,#c2410c);color:#fff;font-weight:700;padding:.55em 0;letter-spacing:.08em}
-#rv-marquee span{display:inline-block;animation:rvMq 26s linear infinite}
-@keyframes rvMq{to{transform:translateX(-50%)}}
-.rv-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-.rv-reveal.rv-in{opacity:1;transform:none}
-.rv-count{font-variant-numeric:tabular-nums}
-@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv-reveal{opacity:1;transform:none}}
-</style>
-<script>
-(function(){
-var bar=document.createElement('div');bar.id='rv-progress';document.body.appendChild(bar);
-addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-var mq=document.createElement('div');mq.id='rv-marquee';mq.innerHTML='<span>'+'SEO 18 項檢測 · GEO 11 項檢測 · AI 引用友善度 · 結構化資料 · 30 秒出分 · 逐項修正建議 · '+'SEO 18 項檢測 · GEO 11 項檢測 · AI 引用友善度 · 結構化資料 · 30 秒出分 · 逐項修正建議 · '+'</span>';
-var hd=document.querySelector('header'); if(hd&&hd.parentNode) hd.parentNode.insertBefore(mq,hd.nextSibling); else document.body.prepend(mq);
-var els=document.querySelectorAll('section,.panel,.card,article,h2');
-els.forEach(function(e,i){e.classList.add('rv-reveal');e.style.transitionDelay=(i%4*70)+'ms'});
-var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('rv-in');io.unobserve(en.target)}})},{threshold:.08});
-els.forEach(function(e){io.observe(e)});
-// count-up: pure numbers in leaf elements
-document.querySelectorAll('strong,b,.num,.v,td,span,div').forEach(function(e){
- if(e.children.length)return; var t=e.textContent.trim(); var m=t.match(/^([\d,]+)(\+|%|項|頁|種|支|站)?$/);
- if(!m)return; var target=parseInt(m[1].replace(/,/g,'')); if(!target||target>100000)return;
- e.classList.add('rv-count'); var done=false;
- var io2=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!done){done=true;var s=performance.now();
-  (function tick(n){var p=Math.min(1,(n-s)/1200);e.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString()+(m[2]||'');if(p<1)requestAnimationFrame(tick)})(s);
-  io2.disconnect()}},{threshold:.4}); io2.observe(e);
-});
-
-})();
-</script>
-</body></html>"
+"</main><footer><p>大同水電行 © 2026</p></footer></body></html>"
 ].join("\n");
 var SAMPLE_BAD=[
 "<html><head><title>首頁</title></head><body>",
@@ -1272,6 +1280,171 @@ $("#dlLead").addEventListener("click",function(){
   if(!t){$("#copyHint").textContent="請先填寫欄位再下載。";return}
   download("contact-message.txt",t);
 });
+
+
+/* ---------- SEO 三合一工具（原創：Meta 檢視 + NoFollow 清單 + 頁面報告 + 超越功能） ---------- */
+var tkLast=null;
+function tkPx(s){var w=0;for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);w+=c>255?15:(c===32?4:8)}return w}
+function tkAnalyze(html,pageUrl,kw){
+  var doc=new DOMParser().parseFromString(html,"text/html");
+  function meta(sel){var m=doc.querySelector(sel);return m?(m.getAttribute("content")||"").trim():""}
+  var title=(doc.title||"").trim(), desc=meta('meta[name="description"]');
+  var baseHost=""; try{baseHost=new URL(pageUrl||"https://example.com/").hostname}catch(e){}
+  var bodyText=(doc.body?doc.body.textContent:"").replace(/\s+/g," ").trim();
+  var headings=$$("h1,h2,h3,h4,h5,h6",doc).map(function(h){return{level:+h.tagName[1],text:h.textContent.replace(/\s+/g," ").trim()}});
+  var links=$$("a[href]",doc).map(function(a){
+    var href=a.getAttribute("href")||"", rel=(a.getAttribute("rel")||"").toLowerCase();
+    var abs=href; try{abs=new URL(href,pageUrl||"https://example.com/").href}catch(e){}
+    var host=""; try{host=new URL(abs).hostname}catch(e){}
+    var kind=/nofollow/.test(rel)?"nofollow":/sponsored/.test(rel)?"sponsored":/ugc/.test(rel)?"ugc":"dofollow";
+    return{href:abs,anchor:a.textContent.replace(/\s+/g," ").trim(),rel:rel,kind:kind,
+      scope:(host&&baseHost&&host!==baseHost)?"external":"internal",
+      target:a.getAttribute("target")||"",unsafe:(a.getAttribute("target")==="_blank"&&!/noopener/.test(rel))};
+  });
+  var imgs=$$("img",doc).map(function(im){return{src:im.getAttribute("src")||"",alt:im.getAttribute("alt"),
+    lazy:im.getAttribute("loading")==="lazy",w:im.getAttribute("width")||"",h:im.getAttribute("height")||""}});
+  var ld=[]; $$('script[type="application/ld+json"]',doc).forEach(function(s){
+    try{var o=JSON.parse(s.textContent);var arr=o["@graph"]||[o];
+      arr.forEach(function(x){ld.push({type:x["@type"]||"(未宣告)",ok:true})});
+    }catch(e){ld.push({type:"JSON 格式錯誤",ok:false})}});
+  var og={title:meta('meta[property="og:title"]'),desc:meta('meta[property="og:description"]'),
+    image:meta('meta[property="og:image"]'),type:meta('meta[property="og:type"]'),site:meta('meta[property="og:site_name"]'),url:meta('meta[property="og:url"]')};
+  var kwCount=0,kwIn={title:false,desc:false,h1:false,first100:false};
+  if(kw){var hay=bodyText.toLowerCase(),k=kw.toLowerCase(),i=0;
+    while((i=hay.indexOf(k,i))>=0){kwCount++;i+=k.length}
+    kwIn.title=title.toLowerCase().indexOf(k)>=0;kwIn.desc=desc.toLowerCase().indexOf(k)>=0;
+    kwIn.h1=headings.some(function(h){return h.level===1&&h.text.toLowerCase().indexOf(k)>=0});
+    kwIn.first100=bodyText.slice(0,300).toLowerCase().indexOf(k)>=0;}
+  return{url:pageUrl||"",title:title,desc:desc,keywords:meta('meta[name="keywords"]'),
+    robots:meta('meta[name="robots"]'),canonical:(doc.querySelector('link[rel="canonical"]')||{}).href||"",
+    lang:doc.documentElement.getAttribute("lang")||"",viewport:meta('meta[name="viewport"]'),
+    charset:(doc.querySelector("meta[charset]")||{getAttribute:function(){return""}}).getAttribute("charset")||"",
+    favicon:!!doc.querySelector('link[rel~="icon"]'),og:og,
+    twitter:meta('meta[name="twitter:card"]'),
+    hreflang:$$('link[rel="alternate"][hreflang]',doc).map(function(l){return l.getAttribute("hreflang")}),
+    headings:headings,links:links,imgs:imgs,ld:ld,wordCount:bodyText.length,
+    textRatio:html.length?Math.round(bodyText.length/html.length*100):0,
+    kw:kw,kwCount:kwCount,kwIn:kwIn,
+    kwDensity:(kw&&bodyText.length)?(kwCount*kw.length/bodyText.length*100).toFixed(2):"0"};
+}
+function tkBadge(ok,warn){return ok?"<span class='chip pass'>通過</span>":(warn?"<span class='chip warn'>注意</span>":"<span class='chip fail'>缺漏</span>")}
+function tkRender(r){
+  tkLast=r;
+  var h1=r.headings.filter(function(h){return h.level===1});
+  var nf=r.links.filter(function(l){return l.kind!=="dofollow"});
+  var ext=r.links.filter(function(l){return l.scope==="external"});
+  var noAlt=r.imgs.filter(function(i){return i.alt===null||i.alt===""});
+  var emptyAnchor=r.links.filter(function(l){return !l.anchor});
+  var unsafe=r.links.filter(function(l){return l.unsafe});
+  var out="<h2 class='sec'>三合一檢測結果</h2><div class='rule'></div>";
+  out+="<div class='summary-strip'><span class='s'>連結 "+r.links.length+"（外連 "+ext.length+"／內連 "+(r.links.length-ext.length)+"）</span>"+
+    "<span class='s'>NoFollow 類 "+nf.length+"</span><span class='s'>圖片 "+r.imgs.length+"（缺 alt "+noAlt.length+"）</span>"+
+    "<span class='s'>可見文字 "+r.wordCount+" 字</span><span class='s'>文字/原始碼 "+r.textRatio+"%</span>"+
+    (r.kw?"<span class='s'>關鍵字「"+esc(r.kw)+"」出現 "+r.kwCount+" 次，密度 "+r.kwDensity+"%</span>":"")+"</div>";
+
+  /* 1 Meta */
+  out+="<div class='check-group'><h3>① Meta 一鍵檢視（超越 SEO Meta in One Click）</h3><div class='check-list'>";
+  function row(name,ok,warn,found){out+="<div class='check'><div class='st'>"+tkBadge(ok,warn)+"</div><div><span class='t'>"+name+"</span><div class='found'>"+found+"</div></div></div>"}
+  row("Title 標題",r.title.length>=10&&r.title.length<=60,!!r.title,esc(r.title||"（缺）")+"｜"+r.title.length+" 字，約 "+tkPx(r.title)+"px（Google 約 580px 截斷）");
+  row("Meta Description",r.desc.length>=50&&r.desc.length<=170,!!r.desc,esc(clip(r.desc,120)||"（缺）")+"｜"+r.desc.length+" 字");
+  row("Canonical",!!r.canonical,false,esc(r.canonical||"（缺）"));
+  row("Robots",!/noindex/i.test(r.robots),false,esc(r.robots||"（未設定，預設可索引）"));
+  row("Viewport",/device-width/.test(r.viewport),false,esc(r.viewport||"（缺）"));
+  row("Charset / Lang / Favicon",!!r.charset&&!!r.lang&&r.favicon,!!(r.charset||r.lang),esc((r.charset||"缺編碼")+" / "+(r.lang||"缺 lang")+" / "+(r.favicon?"有圖示":"缺圖示")));
+  row("OG 分享標籤",!!(r.og.title&&r.og.desc&&r.og.image&&r.og.type),!!(r.og.title||r.og.image),
+    "title "+(r.og.title?"✓":"✗")+"、description "+(r.og.desc?"✓":"✗")+"、image "+(r.og.image?"✓":"✗")+"、type "+(r.og.type?"✓":"✗")+"、site_name "+(r.og.site?"✓":"✗"));
+  row("Twitter Card",!!r.twitter,false,esc(r.twitter||"（缺）"));
+  row("Hreflang",r.hreflang.length>0,true,r.hreflang.length?esc(r.hreflang.join(", ")):"（未設定，單一語言站可省略）");
+  row("JSON-LD 結構化資料",r.ld.length>0&&r.ld.every(function(x){return x.ok}),r.ld.length>0,
+    r.ld.length?esc(r.ld.map(function(x){return x.type}).join("、")):"（缺）");
+  if(r.kw)row("關鍵字位置",r.kwIn.title&&r.kwIn.h1,r.kwIn.title||r.kwIn.desc,
+    "Title "+(r.kwIn.title?"✓":"✗")+"、Description "+(r.kwIn.desc?"✓":"✗")+"、H1 "+(r.kwIn.h1?"✓":"✗")+"、前 300 字 "+(r.kwIn.first100?"✓":"✗")+"｜密度 "+r.kwDensity+"%（建議約 1–3%，過高像堆砌）");
+  out+="</div></div>";
+
+  /* 分享預覽 */
+  out+="<div class='check-group'><h3>分享預覽（超越功能）</h3><div class='cols'>"+
+    "<div class='card'><h3>Google 搜尋結果</h3><p style='color:#1a0dab;font-size:19px'>"+esc(clip(r.title||"（無標題）",60))+"</p><p style='color:#006621;font-size:13px'>"+esc(r.url||r.canonical||"example.com.tw")+"</p><p>"+esc(clip(r.desc||"（無描述，Google 會自己抓一段）",150))+"</p></div>"+
+    "<div class='card'><h3>LINE / Facebook 分享卡</h3>"+(r.og.image?"<p class='hint'>OG 圖片："+esc(clip(r.og.image,80))+"</p>":"<p class='hint'>缺 og:image，分享時沒有大圖，點擊率差很多。</p>")+
+    "<p><b>"+esc(r.og.title||r.title||"（無標題）")+"</b></p><p>"+esc(clip(r.og.desc||r.desc||"（無描述）",110))+"</p><p class='hint'>"+esc(r.og.site||"")+"</p></div></div></div>";
+
+  /* 標題階層 */
+  out+="<div class='check-group'><h3>H1–H6 標題階層（共 "+r.headings.length+" 個，H1 "+h1.length+" 個"+(h1.length===1?" ✓":"，建議恰好 1 個")+"）</h3><div class='card'>"+
+    (r.headings.length?r.headings.map(function(h){return "<div style='margin-left:"+((h.level-1)*22)+"px'><b>H"+h.level+"</b> "+esc(h.text||"（空標題）")+"</div>"}).join(""):"<p>沒有任何標題標籤。</p>")+"</div></div>";
+
+  /* 2 NoFollow */
+  out+="<div class='check-group'><h3>② NoFollow 連結清單（超越 NoFollow 擴充）</h3>"+
+    "<p class='hint'>dofollow "+(r.links.length-nf.length)+"、nofollow/sponsored/ugc "+nf.length+"、空錨文字 "+emptyAnchor.length+"、target=_blank 未加 noopener "+unsafe.length+"（安全與效能問題）。</p>"+
+    "<div style='overflow-x:auto'><table class='resp'><tr><th>屬性</th><th>內/外</th><th>錨文字</th><th>連結</th></tr>"+
+    r.links.slice(0,200).map(function(l){return "<tr><td data-k='屬性'>"+(l.kind==="dofollow"?"<span class='chip pass'>dofollow</span>":"<span class='chip fail'>"+l.kind+"</span>")+
+      "</td><td data-k='內/外'>"+(l.scope==="external"?"外部":"內部")+"</td><td data-k='錨文字'>"+esc(clip(l.anchor,40)||"（空）")+
+      "</td><td data-k='連結' style='word-break:break-all;font-size:13px'>"+esc(clip(l.href,90))+"</td></tr>"}).join("")+
+    "</table></div>"+(r.links.length>200?"<p class='hint'>只顯示前 200 個，完整清單請匯出 CSV。</p>":"")+"</div>";
+
+  /* 3 圖片與報告 */
+  out+="<div class='check-group'><h3>③ 頁面報告：圖片稽核（超越 Ahrefs Toolbar 免費版）</h3><div class='check-list'>";
+  row("圖片 alt",r.imgs.length===0||noAlt.length===0,noAlt.length<=r.imgs.length/2,r.imgs.length+" 張圖，缺 alt "+noAlt.length+" 張");
+  var lazy=r.imgs.filter(function(i){return i.lazy}).length;
+  row("圖片 lazy loading",r.imgs.length===0||lazy>0,true,lazy+" / "+r.imgs.length+" 張有 loading=lazy");
+  var sized=r.imgs.filter(function(i){return i.w&&i.h}).length;
+  row("圖片尺寸宣告（防版面跳動 CLS）",r.imgs.length===0||sized===r.imgs.length,sized>0,sized+" / "+r.imgs.length+" 張有 width/height");
+  out+="</div></div>";
+
+  /* 修正碼 */
+  var fix=[];
+  if(!r.desc)fix.push('<meta name="description" content="在這裡寫 50–170 字：服務＋地區＋特色">');
+  if(!r.canonical&&r.url)fix.push('<link rel="canonical" href="'+r.url+'">');
+  if(!r.og.title)fix.push('<meta property="og:title" content="'+esc(r.title||"網站標題")+'">');
+  if(!r.og.desc)fix.push('<meta property="og:description" content="'+esc(clip(r.desc,110)||"網站描述")+'">');
+  if(!r.og.image)fix.push('<meta property="og:image" content="https://你的網域/og-image.jpg">');
+  if(!r.og.type)fix.push('<meta property="og:type" content="website">');
+  if(!r.twitter)fix.push('<meta name="twitter:card" content="summary_large_image">');
+  if(!r.ld.length)fix.push('<script type="application/ld+json">\n{"@context":"https://schema.org","@type":"LocalBusiness","name":"你的店名","telephone":"09xx-xxx-xxx","address":{"@type":"PostalAddress","addressLocality":"地區","addressCountry":"TW"}}\n<\/script>');
+  out+="<div class='check-group'><h3>修正碼產生器（超越功能）</h3><div class='card'>"+
+    (fix.length?"<p>缺漏項目已自動產生程式碼，複製貼到 &lt;head&gt; 內再改成你的資料：</p><textarea id='tkFix' rows='"+Math.min(14,fix.length*2+2)+"' readonly>"+esc(fix.join("\n"))+"</textarea>"+
+      "<div class='btn-row'><button class='btn small' type='button' id='tkCopyFix'>複製修正碼</button></div>"
+      :"<p>主要標籤都齊全，沒有需要產生的修正碼。</p>")+"</div></div>";
+
+  out+="<div class='btn-row'><button class='btn' type='button' id='tkCsv'>匯出連結 CSV</button>"+
+    "<button class='btn ghost' type='button' id='tkJson'>匯出完整報告 JSON</button></div>";
+  $("#tkResult").innerHTML=out;
+  var cf=$("#tkCopyFix"); if(cf)cf.onclick=function(){navigator.clipboard.writeText($("#tkFix").value);cf.textContent="已複製"};
+  $("#tkCsv").onclick=function(){
+    var csv="kind,scope,anchor,href,rel\n"+r.links.map(function(l){
+      return [l.kind,l.scope,'"'+l.anchor.replace(/"/g,'""')+'"','"'+l.href.replace(/"/g,'""')+'"','"'+l.rel+'"'].join(",")}).join("\n");
+    tkDownload("seo-links.csv","\ufeff"+csv,"text/csv")};
+  $("#tkJson").onclick=function(){tkDownload("seo-report.json",JSON.stringify(r,null,2),"application/json")};
+  $("#tkResult").scrollIntoView({behavior:"smooth"});
+}
+function tkDownload(name,text,type){
+  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:type}));
+  a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
+}
+function tkRun(html){
+  if(!html||html.trim().length<50){$("#tkMsg").innerHTML="<div class='notice red'>原始碼太短或空白，請貼上完整 HTML，或按「載入示範原始碼」試試。</div>";return}
+  $("#tkMsg").innerHTML="";
+  tkRender(tkAnalyze(html,$("#tkUrl").value.trim(),$("#tkKw").value.trim()));
+}
+var tkGo=$("#tkGo");
+if(tkGo){
+  tkGo.onclick=function(){tkRun($("#tkHtml").value)};
+  $("#tkSelf").onclick=function(){$("#tkUrl").value=location.href;tkRun("<!doctype html>\n"+document.documentElement.outerHTML)};
+  $("#tkSample").onclick=function(){
+    $("#tkUrl").value="https://example.com.tw/";$("#tkKw").value="三峽記帳士";
+    $("#tkHtml").value='<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><title>三峽記帳士｜永登工商稅務記帳士事務所</title><meta name="description" content="三峽記帳士事務所，提供公司設立、記帳報稅、薪資勞健保服務，服務三峽、樹林、鶯歌地區中小企業，國家考試合格親辦。"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="canonical" href="https://example.com.tw/"><meta property="og:title" content="三峽記帳士｜永登事務所"><meta property="og:description" content="公司設立、記帳報稅，一站搞定。"><meta property="og:type" content="website"><script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"永登事務所","telephone":"0935-000000"}<\/script></head><body><h1>三峽記帳士，報稅不用自己煩</h1><h2>服務項目</h2><p>公司設立、記帳、營業稅申報。</p><h2>常見問題</h2><p>費用怎麼算？依憑證量報價。</p><img src="office.jpg" alt="事務所辦公室"><img src="team.jpg"><a href="/services">服務項目</a> <a href="https://www.gov.tw/" rel="nofollow noopener" target="_blank">政府網站</a> <a href="https://example.org/ad" rel="sponsored">廣告連結</a></body></html>';
+    tkRun($("#tkHtml").value)};
+  $("#tkFetch").onclick=function(){
+    var u=$("#tkUrl").value.trim();
+    if(!u){$("#tkMsg").innerHTML="<div class='notice red'>先輸入網址。</div>";return}
+    $("#tkMsg").innerHTML="<div class='notice'><span class='spin'></span>抓取中…</div>";
+    fetch(u).then(function(res){return res.text()}).then(function(t){
+      $("#tkHtml").value=t;tkRun(t);
+    }).catch(function(){
+      $("#tkMsg").innerHTML="<div class='notice red'>抓不到：瀏覽器 CORS 安全政策擋下跨站抓取（多數網站都這樣，不代表網站有問題）。請在該網頁按 Ctrl+U 複製原始碼，貼到上方欄位再檢測。</div>"});
+  };
+  /* 書籤工具：原創程式，在任何頁面高亮 nofollow 類連結 + 統計面板 */
+  var bm="javascript:(function(){var n=0,t=0;document.querySelectorAll('a[href]').forEach(function(a){t++;var r=(a.rel||'').toLowerCase();if(/nofollow|sponsored|ugc/.test(r)){n++;a.style.outline='3px solid #d32f2f';a.style.background='#ffebee';a.title='['+r+'] '+(a.title||'')}});var d=document.createElement('div');d.style.cssText='position:fixed;top:12px;right:12px;z-index:2147483647;background:#0f5e5c;color:#fff;padding:14px 18px;font:14px sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.35);max-width:320px;line-height:1.6';var m=document.querySelector('meta[name=description]');d.innerHTML='<b>SEO三合一標記</b><br>連結 '+t+' 個，NoFollow類 '+n+' 個（紅框）<br>Title：'+document.title+'<br>描述：'+(m?m.content:'（缺）')+'<br>H1：'+document.querySelectorAll('h1').length+' 個<br><button onclick=this.parentNode.remove() style=margin-top:8px>關閉</button>';document.body.appendChild(d)})();";
+  var bml=$("#tkBookmarklet"); if(bml)bml.setAttribute("href",bm);
+}
 
 /* ---------- 啟動 ---------- */
 var m=location.hash.match(/^#\/(\w+)/);
